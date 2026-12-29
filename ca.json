@@ -1,0 +1,1895 @@
+{
+  "sources": {
+    "inter": "https://www.icai.org/post/question-papers-intermediate-course",
+    "foundation": "https://www.icai.org/post/question-papers-foundation-course",
+    "final": "https://www.icai.org/post/question-papers-final-course",
+    "r1": "https://www.icai.org/post/rtp-foundation-course-jan2027",
+    "r2": "https://www.icai.org/post/rtp-intermediate-course-jan2027",
+    "r3": "https://www.icai.org/post/rtp-final-course-nov2026",
+    "rf": "https://www.icai.org/post/rtp-foundation-course-sep2026",
+    "ri": "https://www.icai.org/post/rtp-intermediate-course-sep2026",
+    "rfMay": "https://www.icai.org/post/rtp-foundation-course-may2026",
+    "riMay": "https://www.icai.org/post/rtp-intermediate-course-may2026",
+    "rfinal": "https://www.icai.org/post/rtp-final-course-may2026",
+    "af": "https://www.icai.org/post/sugg-ans-fnd-sep2026",
+    "ai": "https://www.icai.org/post/sugg-ans-inter-sep2026",
+    "afMay": "https://www.icai.org/post/sugg-ans-fnd-may2026",
+    "aMay": "https://www.icai.org/post/sugg-ans-inter-may2026",
+    "a3": "https://www.icai.org/post/sugg-ans-final-may2026",
+    "m1": "https://boslive.icai.org/education_content_modelTestPapers.php?c=Foundation",
+    "m2": "https://boslive.icai.org/education_content_modelTestPapers.php?c=Intermediate",
+    "m3": "https://boslive.icai.org/education_content_modelTestPapers.php?c=Final"
+  },
+  "docs": [
+    {
+      "level": 1,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94131bos-aps4903-int-sep2026-p1.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94157bos-aps4903-int-sep2026-p2.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94185bos-aps4903-int-sep2026-p3.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94186bos-aps4903-int-sep2026-p4.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "5",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94207bos-aps4903-int-sep2026-p5.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "6",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94309bos-aps4903-int-sep2026-p6.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92099bos-aps4903-int-may2026-p1.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92143bos-aps4903-int-may2026-p2.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92144bos-aps4903-int-may2026-p3.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92190bos-aps4903-int-may2026-p4.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "5",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92223bos-aps4903-int-may2026-p5.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "6",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92261bos-aps4903-int-may2026-p6.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "January 2026",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/90276bos-aps3856-int-jan2026-p1.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "January 2026",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/90277bos-aps3856-int-jan2026-p2.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "January 2026",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/90292bos-aps3856-int-jan2026-p3.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "January 2026",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/90301bos-aps3856-int-jan2026-p4.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "January 2026",
+      "type": "PYQ",
+      "paper": "5",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/90667bos-aps3856-int-jan2026-p5.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "January 2026",
+      "type": "PYQ",
+      "paper": "6",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/90369bos-aps3856-int-jan2026-p6.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "September 2025",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/88187bos-aps2271-int-p1-sep2025.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "September 2025",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/88188bos-aps2271-int-p2-sep2025.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "September 2025",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/88227bos-aps2271-int-p3-sep2025.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "September 2025",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/88318bos-aps2271-int-p4-sep2025.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "September 2025",
+      "type": "PYQ",
+      "paper": "5",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/88273bos-aps2271-int-p5-sep2025.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "September 2025",
+      "type": "PYQ",
+      "paper": "6",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/88294bos160925.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "May 2025",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/85767bos-aps471-int-p1.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "May 2025",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/85778bos-aps471-int-p2.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "May 2025",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/85835bos-aps471-int-p3.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "May 2025",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/86049bos-aps471-int-p4.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "May 2025",
+      "type": "PYQ",
+      "paper": "5",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/86050bos-aps471-int-p5.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "May 2025",
+      "type": "PYQ",
+      "paper": "6",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/86051bos-aps471-int-p6.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "January 2025",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/84035bos67735.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "January 2025",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/84075bos67789.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "January 2025",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/84221bos67894-p3.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "January 2025",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/84222bos67894-p4.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "January 2025",
+      "type": "PYQ",
+      "paper": "5",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/84223bos67894-p5.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "January 2025",
+      "type": "PYQ",
+      "paper": "6",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/84224bos67894-p6.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "September 2024",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/82175bos66213.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "September 2024",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/82193bos66232.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "September 2024",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/82205bos66245.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "September 2024",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/82219bos66270.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "September 2024",
+      "type": "PYQ",
+      "paper": "5",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/82232bos66294.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "September 2024",
+      "type": "PYQ",
+      "paper": "6",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/82246bos66313.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "May 2024",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/80139bos64251.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "May 2024",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/80143bos64255.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "May 2024",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/80214bos64362.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "May 2024",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/80257bos64413.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "May 2024",
+      "type": "PYQ",
+      "paper": "5",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/80289bos64445.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 1,
+      "term": "May 2024",
+      "type": "PYQ",
+      "paper": "6",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/80550bos64734.pdf",
+      "src": "inter"
+    },
+    {
+      "level": 0,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94143bos-aps6246-fnd-sep2026-p1.pdf",
+      "src": "foundation"
+    },
+    {
+      "level": 0,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94162bos-aps6246-fnd-sep2026-p2.pdf",
+      "src": "foundation"
+    },
+    {
+      "level": 0,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94179bos-aps6246-fnd-sep2026-p3.pdf",
+      "src": "foundation"
+    },
+    {
+      "level": 0,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94331bos-aps6246-fnd-sep2026-p4.pdf",
+      "src": "foundation"
+    },
+    {
+      "level": 0,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "Hindi",
+      "url": "https://resource.cdn.icai.org/94310bos-aps6246-fnd-sep2026-p2h.pdf",
+      "src": "foundation"
+    },
+    {
+      "level": 0,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Question",
+      "series": "Hindi",
+      "url": "https://resource.cdn.icai.org/94311bos-aps6246-fnd-sep2026-p3h.pdf",
+      "src": "foundation"
+    },
+    {
+      "level": 0,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Question",
+      "series": "Hindi",
+      "url": "https://resource.cdn.icai.org/94312bos-aps6246-fnd-sep2026-p4h.pdf",
+      "src": "foundation"
+    },
+    {
+      "level": 0,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92236bos-aps5106-p1.pdf",
+      "src": "foundation"
+    },
+    {
+      "level": 0,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92284bos-aps5106-p2.pdf",
+      "src": "foundation"
+    },
+    {
+      "level": 0,
+      "term": "January 2026",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/90640bos-aps4047-fnd-jan2026-p1.pdf",
+      "src": "foundation"
+    },
+    {
+      "level": 0,
+      "term": "January 2026",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/90641bos-aps4047-fnd-jan2026-p2.pdf",
+      "src": "foundation"
+    },
+    {
+      "level": 0,
+      "term": "September 2025",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/88313bos-aps2395-fnd-sep2025-p1.pdf",
+      "src": "foundation"
+    },
+    {
+      "level": 0,
+      "term": "September 2025",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/88339bos-aps2395-fnd-sep2025-p2.pdf",
+      "src": "foundation"
+    },
+    {
+      "level": 0,
+      "term": "May 2025",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/85933bos-aps655-fnd-acc-p1.pdf",
+      "src": "foundation"
+    },
+    {
+      "level": 0,
+      "term": "May 2025",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/85949bos-aps655-fnd-bl-p1.pdf",
+      "src": "foundation"
+    },
+    {
+      "level": 0,
+      "term": "January 2025",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/84047bos130125.pdf",
+      "src": "foundation"
+    },
+    {
+      "level": 0,
+      "term": "January 2025",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/84098bos67816.pdf",
+      "src": "foundation"
+    },
+    {
+      "level": 0,
+      "term": "September 2024",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/82221bos66272-p1.pdf",
+      "src": "foundation"
+    },
+    {
+      "level": 0,
+      "term": "September 2024",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/82222bos66272-p2.pdf",
+      "src": "foundation"
+    },
+    {
+      "level": 0,
+      "term": "June 2024",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/80830bos65028.pdf",
+      "src": "foundation"
+    },
+    {
+      "level": 0,
+      "term": "June 2024",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/80839bos65047.pdf",
+      "src": "foundation"
+    },
+    {
+      "level": 2,
+      "term": "November 2026",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94993bos-aps6677-final-nov2026-p1.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "November 2026",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/95256bos-aps6677-final-nov2026-p2.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "November 2026",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/95257bos-aps6677-final-nov2026-p3.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "November 2026",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/95258bos-aps6677-final-nov2026-p4.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "November 2026",
+      "type": "PYQ",
+      "paper": "5",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/95259bos-aps6677-final-nov2026-p5.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "November 2026",
+      "type": "PYQ",
+      "paper": "6",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/95260bos-aps6677-final-nov2026-p6.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92055bos-aps4903-final-may2026-p1.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92056bos-aps4903-final-may2026-p2.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92098bos-aps4903-final-may2026-p3.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92141bos-aps4903-final-may2026-p4.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "5",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92142bos-aps4903-final-may2026-p5.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "6",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92220bos-aps4903-final-may2026-p6.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "January 2026",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/90237bos-aps3809-final-p1.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "January 2026",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/90270bos-aps3809-final-p2.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "January 2026",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/90287bos-aps3809-final-p3.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "January 2026",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/90293bos-aps3809-final-p4.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "January 2026",
+      "type": "PYQ",
+      "paper": "5",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/90320bos-aps3809-final-p5.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "January 2026",
+      "type": "PYQ",
+      "paper": "6",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/90368bos-aps3809-final-p6.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "September 2025",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/88181bos-aps2265-final-p1.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "September 2025",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/88182bos-aps2265-final-p2.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "September 2025",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/88298bos-final160925-p3.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "September 2025",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/88299bos-final160925-p4.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "September 2025",
+      "type": "PYQ",
+      "paper": "5",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/88300bos-final160925-p5.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "September 2025",
+      "type": "PYQ",
+      "paper": "6",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/88274bos-aps2265-final-p6.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "May 2025",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/85768bos-aps471-final-p1.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "May 2025",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/85769bos-aps471-final-p2.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "May 2025",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/85945bos-aps471-final-p3.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "May 2025",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/85946bos-aps471-final-p4.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "May 2025",
+      "type": "PYQ",
+      "paper": "5",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/85947bos-aps471-final-p5.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "May 2025",
+      "type": "PYQ",
+      "paper": "6",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/85948bos-aps471-final-p6.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "November 2024",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/82721bos66806.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "November 2024",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/82720bos66805.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "November 2024",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/82760bos66833.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "November 2024",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/82790bos66863.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "November 2024",
+      "type": "PYQ",
+      "paper": "5",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/82884bos66971p5.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "November 2024",
+      "type": "PYQ",
+      "paper": "6",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/82885bos66971p6.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "May 2024",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/80128bos64233.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "May 2024",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/80144bos64256.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "May 2024",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/80192bos64339.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "May 2024",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/80261bos64418.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "May 2024",
+      "type": "PYQ",
+      "paper": "5",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/80531bos64714-p5.pdf",
+      "src": "final"
+    },
+    {
+      "level": 2,
+      "term": "May 2024",
+      "type": "PYQ",
+      "paper": "6",
+      "role": "Question",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/80532bos64714-p6.pdf",
+      "src": "final"
+    },
+    {
+      "level": 0,
+      "term": "January 2027",
+      "type": "RTP",
+      "paper": "1",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94700bos-aps6578-p1.pdf",
+      "src": "r1"
+    },
+    {
+      "level": 0,
+      "term": "January 2027",
+      "type": "RTP",
+      "paper": "2",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94701bos-aps6578-p2.pdf",
+      "src": "r1"
+    },
+    {
+      "level": 0,
+      "term": "January 2027",
+      "type": "RTP",
+      "paper": "3",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94702bos-aps6578-p3.pdf",
+      "src": "r1"
+    },
+    {
+      "level": 0,
+      "term": "January 2027",
+      "type": "RTP",
+      "paper": "4",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94703bos-aps6578-p4.pdf",
+      "src": "r1"
+    },
+    {
+      "level": 1,
+      "term": "January 2027",
+      "type": "RTP",
+      "paper": "1",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94896bos-aps6603-jan2027-p1.pdf",
+      "src": "r2"
+    },
+    {
+      "level": 1,
+      "term": "January 2027",
+      "type": "RTP",
+      "paper": "2",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94897bos-aps6603-jan2027-p2.pdf",
+      "src": "r2"
+    },
+    {
+      "level": 1,
+      "term": "January 2027",
+      "type": "RTP",
+      "paper": "3",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94898bos-aps6603-jan2027-p3.pdf",
+      "src": "r2"
+    },
+    {
+      "level": 1,
+      "term": "January 2027",
+      "type": "RTP",
+      "paper": "4",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94899bos-aps6603-jan2027-p4.pdf",
+      "src": "r2"
+    },
+    {
+      "level": 1,
+      "term": "January 2027",
+      "type": "RTP",
+      "paper": "5",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94900bos-aps6603-jan2027-p5.pdf",
+      "src": "r2"
+    },
+    {
+      "level": 1,
+      "term": "January 2027",
+      "type": "RTP",
+      "paper": "6",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94901bos-aps6603-jan2027-p6.pdf",
+      "src": "r2"
+    },
+    {
+      "level": 1,
+      "term": "January 2027",
+      "type": "RTP",
+      "paper": "5",
+      "role": "Corrigendum",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/95131bos-aps6603-p5-corrigendum.pdf",
+      "src": "r2"
+    },
+    {
+      "level": 2,
+      "term": "November 2026",
+      "type": "RTP",
+      "paper": "1",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/93963bos-aps6169-rtp-nov2026-ch1.pdf",
+      "src": "r3"
+    },
+    {
+      "level": 2,
+      "term": "November 2026",
+      "type": "RTP",
+      "paper": "2",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/93964bos-aps6169-rtp-nov2026-ch2.pdf",
+      "src": "r3"
+    },
+    {
+      "level": 2,
+      "term": "November 2026",
+      "type": "RTP",
+      "paper": "3",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/93965bos-aps6169-rtp-nov2026-ch3.pdf",
+      "src": "r3"
+    },
+    {
+      "level": 2,
+      "term": "November 2026",
+      "type": "RTP",
+      "paper": "4",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/93966bos-aps6169-rtp-nov2026-ch4.pdf",
+      "src": "r3"
+    },
+    {
+      "level": 2,
+      "term": "November 2026",
+      "type": "RTP",
+      "paper": "5",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/93967bos-aps6169-rtp-nov2026-ch5.pdf",
+      "src": "r3"
+    },
+    {
+      "level": 2,
+      "term": "November 2026",
+      "type": "RTP",
+      "paper": "6",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/93968bos-aps6169-rtp-nov2026-ch6.pdf",
+      "src": "r3"
+    },
+    {
+      "level": 2,
+      "term": "November 2026",
+      "type": "RTP",
+      "paper": "2",
+      "role": "Corrigendum",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94274bos-aps6169-rtp-nov2026-ch2-corrign.pdf",
+      "src": "r3"
+    },
+    {
+      "level": 0,
+      "term": "September 2026",
+      "type": "RTP",
+      "paper": "1",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92817bos-rtp-fnd-sep2026-p1.pdf",
+      "src": "rf"
+    },
+    {
+      "level": 0,
+      "term": "September 2026",
+      "type": "RTP",
+      "paper": "2",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92774bos-rtp-fnd-sep2026-p2.pdf",
+      "src": "rf"
+    },
+    {
+      "level": 0,
+      "term": "September 2026",
+      "type": "RTP",
+      "paper": "3",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92775bos-rtp-fnd-sep2026-p3.pdf",
+      "src": "rf"
+    },
+    {
+      "level": 0,
+      "term": "September 2026",
+      "type": "RTP",
+      "paper": "4",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92776bos-rtp-fnd-sep2026-p4.pdf",
+      "src": "rf"
+    },
+    {
+      "level": 1,
+      "term": "September 2026",
+      "type": "RTP",
+      "paper": "1",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92943rtp-int-sep2026-1.pdf",
+      "src": "ri"
+    },
+    {
+      "level": 1,
+      "term": "September 2026",
+      "type": "RTP",
+      "paper": "2",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92944rtp-int-sep2026-2.pdf",
+      "src": "ri"
+    },
+    {
+      "level": 1,
+      "term": "September 2026",
+      "type": "RTP",
+      "paper": "3",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/93078rtp-int-sep2026-3.pdf",
+      "src": "ri"
+    },
+    {
+      "level": 1,
+      "term": "September 2026",
+      "type": "RTP",
+      "paper": "4",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92945rtp-int-sep2026-4.pdf",
+      "src": "ri"
+    },
+    {
+      "level": 1,
+      "term": "September 2026",
+      "type": "RTP",
+      "paper": "5",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92946rtp-int-sep2026-5.pdf",
+      "src": "ri"
+    },
+    {
+      "level": 1,
+      "term": "September 2026",
+      "type": "RTP",
+      "paper": "6",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/93044rtp-int-sep2026-6.pdf",
+      "src": "ri"
+    },
+    {
+      "level": 0,
+      "term": "May 2026",
+      "type": "RTP",
+      "paper": "1",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/91017bos-aps4251-fnd-p1.pdf",
+      "src": "rfMay"
+    },
+    {
+      "level": 0,
+      "term": "May 2026",
+      "type": "RTP",
+      "paper": "2",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/91003bos-aps4251-fnd-p2.pdf",
+      "src": "rfMay"
+    },
+    {
+      "level": 0,
+      "term": "May 2026",
+      "type": "RTP",
+      "paper": "3",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/91004bos-aps4251-fnd-p3.pdf",
+      "src": "rfMay"
+    },
+    {
+      "level": 0,
+      "term": "May 2026",
+      "type": "RTP",
+      "paper": "4",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/91005bos-aps4251-fnd-p4.pdf",
+      "src": "rfMay"
+    },
+    {
+      "level": 1,
+      "term": "May 2026",
+      "type": "RTP",
+      "paper": "1",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/91018bos-aps4256-int-may2026-p1.pdf",
+      "src": "riMay"
+    },
+    {
+      "level": 1,
+      "term": "May 2026",
+      "type": "RTP",
+      "paper": "2",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/91024bos-aps4256-int-may2026-p2.pdf",
+      "src": "riMay"
+    },
+    {
+      "level": 1,
+      "term": "May 2026",
+      "type": "RTP",
+      "paper": "3",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/91019bos-aps4256-int-may2026-p3.pdf",
+      "src": "riMay"
+    },
+    {
+      "level": 1,
+      "term": "May 2026",
+      "type": "RTP",
+      "paper": "4",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/91025bos-aps4256-int-may2026-p4.pdf",
+      "src": "riMay"
+    },
+    {
+      "level": 1,
+      "term": "May 2026",
+      "type": "RTP",
+      "paper": "5",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/91021bos-aps4256-int-may2026-p5.pdf",
+      "src": "riMay"
+    },
+    {
+      "level": 1,
+      "term": "May 2026",
+      "type": "RTP",
+      "paper": "6",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/91022bos-aps4256-int-may2026-p6.pdf",
+      "src": "riMay"
+    },
+    {
+      "level": 2,
+      "term": "May 2026",
+      "type": "RTP",
+      "paper": "1",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/91035bos-aps4369-final-may2026-p1.pdf",
+      "src": "rfinal"
+    },
+    {
+      "level": 2,
+      "term": "May 2026",
+      "type": "RTP",
+      "paper": "2",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/91030bos-aps4369-final-may2026-p2.pdf",
+      "src": "rfinal"
+    },
+    {
+      "level": 2,
+      "term": "May 2026",
+      "type": "RTP",
+      "paper": "3",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/91039bos-aps4369-final-may2026-p3.pdf",
+      "src": "rfinal"
+    },
+    {
+      "level": 2,
+      "term": "May 2026",
+      "type": "RTP",
+      "paper": "4",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/91033bos-aps4369-final-may2026-p4.pdf",
+      "src": "rfinal"
+    },
+    {
+      "level": 2,
+      "term": "May 2026",
+      "type": "RTP",
+      "paper": "5",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/91040bos-aps4369-final-may2026-p5.pdf",
+      "src": "rfinal"
+    },
+    {
+      "level": 2,
+      "term": "May 2026",
+      "type": "RTP",
+      "paper": "6",
+      "role": "Revision paper",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/91038bos-aps4369-final-may2026-p6.pdf",
+      "src": "rfinal"
+    },
+    {
+      "level": 0,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/95040bos-accounting061126.pdf",
+      "src": "af"
+    },
+    {
+      "level": 0,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/95041bos-paper2-2061126.pdf",
+      "src": "af"
+    },
+    {
+      "level": 0,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/95042bos-paper3-2061126.pdf",
+      "src": "af"
+    },
+    {
+      "level": 0,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/95043bos-paper4-2061126.pdf",
+      "src": "af"
+    },
+    {
+      "level": 1,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94853bos-aps6590-sep2026-sa1.pdf",
+      "src": "ai"
+    },
+    {
+      "level": 1,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94854bos-aps6590-sep2026-sa2.pdf",
+      "src": "ai"
+    },
+    {
+      "level": 1,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94855bos-aps6590-sep2026-sa3.pdf",
+      "src": "ai"
+    },
+    {
+      "level": 1,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94856bos-aps6590-sep2026-sa4.pdf",
+      "src": "ai"
+    },
+    {
+      "level": 1,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "5",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94857bos-aps6590-sep2026-sa5.pdf",
+      "src": "ai"
+    },
+    {
+      "level": 1,
+      "term": "September 2026",
+      "type": "PYQ",
+      "paper": "6",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/94858bos-aps6590-sep2026-sa6.pdf",
+      "src": "ai"
+    },
+    {
+      "level": 0,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/93069bos-aps5734-fnd-may2026-p1.pdf",
+      "src": "afMay"
+    },
+    {
+      "level": 0,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/93070bos-aps5734-fnd-may2026-p2.pdf",
+      "src": "afMay"
+    },
+    {
+      "level": 0,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/93071bos-aps5734-fnd-may2026-p3.pdf",
+      "src": "afMay"
+    },
+    {
+      "level": 0,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/93072bos-aps5734-fnd-may2026-p4.pdf",
+      "src": "afMay"
+    },
+    {
+      "level": 1,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92872bos-sa-int-may2026-p1.pdf",
+      "src": "aMay"
+    },
+    {
+      "level": 1,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92873bos-sa-int-may2026-p2.pdf",
+      "src": "aMay"
+    },
+    {
+      "level": 1,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92874bos-sa-int-may2026-p3.pdf",
+      "src": "aMay"
+    },
+    {
+      "level": 1,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92875bos-sa-int-may2026-p4.pdf",
+      "src": "aMay"
+    },
+    {
+      "level": 1,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "5",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92876bos-sa-int-may2026-p5.pdf",
+      "src": "aMay"
+    },
+    {
+      "level": 1,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "6",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92877bos-sa-int-may2026-p6.pdf",
+      "src": "aMay"
+    },
+    {
+      "level": 2,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92765bos-sa-final-may2026-p1.pdf",
+      "src": "a3"
+    },
+    {
+      "level": 2,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92766bos-sa-final-may2026-p2.pdf",
+      "src": "a3"
+    },
+    {
+      "level": 2,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92767bos-sa-final-may2026-p3.pdf",
+      "src": "a3"
+    },
+    {
+      "level": 2,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92768bos-sa-final-may2026-p4.pdf",
+      "src": "a3"
+    },
+    {
+      "level": 2,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "5",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92769bos-sa-final-may2026-p5.pdf",
+      "src": "a3"
+    },
+    {
+      "level": 2,
+      "term": "May 2026",
+      "type": "PYQ",
+      "paper": "6",
+      "role": "Suggested answer",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/92770bos-sa-final-may2026-p6.pdf",
+      "src": "a3"
+    },
+    {
+      "level": 0,
+      "term": "Course",
+      "type": "MTP",
+      "paper": "all",
+      "role": "Model Test Papers",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/84774bos68243.pdf",
+      "src": "m1"
+    },
+    {
+      "level": 1,
+      "term": "Course",
+      "type": "MTP",
+      "paper": "I",
+      "role": "Model Test Papers Group I",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/84775bos68244-gp1.pdf",
+      "src": "m2"
+    },
+    {
+      "level": 1,
+      "term": "Course",
+      "type": "MTP",
+      "paper": "II",
+      "role": "Model Test Papers Group II",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/84776bos68244-gp2.pdf",
+      "src": "m2"
+    },
+    {
+      "level": 1,
+      "term": "Course",
+      "type": "MTP",
+      "paper": "3",
+      "role": "Model Test Paper 3-A May 2026 Onwards",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/91333bos-aps4545.pdf",
+      "src": "m2"
+    },
+    {
+      "level": 2,
+      "term": "Course",
+      "type": "MTP",
+      "paper": "I",
+      "role": "Model Test Papers Group I",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/84556bos68130-final-gp1.pdf",
+      "src": "m3"
+    },
+    {
+      "level": 2,
+      "term": "Course",
+      "type": "MTP",
+      "paper": "II",
+      "role": "Model Test Papers Group II",
+      "series": "",
+      "url": "https://resource.cdn.icai.org/84557bos68130-final-gp2.pdf",
+      "src": "m3"
+    }
+  ]
+}

@@ -78,8 +78,10 @@ class OfficialLinks(unittest.TestCase):
         import json
         from archive_cases import CASES, destination
         from pathlib import Path
-        src=Path('app.js').read_text()
-        table=json.JSONDecoder().raw_decode(src.split('const icaiArchive = ')[1])[0]
+        table={}
+        for doc in json.loads(Path("ca.json").read_text())["docs"]:
+            if doc["level"]==1 and doc["type"]=="PYQ" and doc["role"]=="Question":
+                table.setdefault(doc["term"],{})[doc["paper"]]=doc["url"]
         self.assertEqual(list(table),list(CASES))
         self.assertEqual(len(table),8)
         links=set()
@@ -90,6 +92,38 @@ class OfficialLinks(unittest.TestCase):
                 self.assertEqual(url,destination(date,number))
                 links.add(url)
         self.assertEqual(len(links),48)
+
+    def test_scope_and_hosts(self):
+        import json
+        from pathlib import Path
+        from urllib.parse import urlsplit
+        from collections import Counter
+        seen=set()
+        groups={}
+        counts=Counter()
+        for file,host in [('ca.json','resource.cdn.icai.org'),('cma.json','cdn.icmai.in')]:
+            data=json.loads(Path(file).read_text())
+            for d in data['docs']:
+                self.assertIn(d['src'],data['sources'])
+                url=urlsplit(d['url'])
+                self.assertEqual((url.scheme,url.netloc),('https',host))
+                self.assertTrue(url.path.lower().endswith('.pdf'))
+                self.assertNotIn(' ',d['url'])
+                self.assertNotIn(d['url'],seen)
+                seen.add(d['url'])
+                counts[d['level']]+=1
+                if d['type']=='PTP':
+                    self.assertEqual(d['term'],'Syllabus 2022')
+                if d['type']=='MTP':
+                    self.assertEqual(d['term'],'Course')
+                    self.assertIn('Model Test Paper',d['role'])
+                if d['type'] in ('MQP','PTP'):
+                    key=tuple(d[k] for k in ('level','term','paper','type','series'))
+                    groups.setdefault(key,[]).append(d['role'])
+        self.assertEqual([counts[i] for i in range(6)],[42,82,63,48,112,120])
+        self.assertEqual(len(groups),100)
+        for pair in groups.values():
+            self.assertIn(pair,[['Question','Answer'],['Question','Question & answer']])
 
 if __name__=='__main__':
     unittest.main()

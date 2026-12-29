@@ -59,31 +59,7 @@ expected = [
   ]
 ]
 assert list(map(len,expected)) == [4,6,6,4,8,10]
-available = [[0,2],[0,3],[],[1,2],[1,3],[]]
-dates = [
-    ['May 2027','January 2027','September 2026','May 2026','January 2026'],
-    ['May 2027','November 2026','May 2026','January 2026'],
-    ['December 2026','June 2026','December 2025','June 2025'],
-]
 url = sys.argv[1] if len(sys.argv)>1 else 'http://localhost:8000/'
-
-def check_reader(p):
-    assert 'ORIGINAL SAMPLE' in p.inner_text('#paper')
-    p.click('#next')
-    p.click('#plus')
-    p.click('#pair button:last-child')
-    assert 'Suggested answer 2' in p.inner_text('#paper')
-    assert p.inner_text('#scale')=='125%'
-    with p.expect_download() as d:
-        p.click('#download')
-    with fitz.open(stream=Path(d.value.path()).read_bytes(),filetype='pdf') as doc:
-        assert len(doc)==2 and 'Suggested answer 2' in doc[1].get_text()
-        assert all('ORIGINAL SAMPLE' in page.get_text() for page in doc)
-    p.click('#pair button:first-child')
-    assert 'Question 2' in p.inner_text('#paper')
-    p.click('#prev')
-    p.click('#minus')
-    assert p.inner_text('#scale')=='100%' and p.is_disabled('#prev')
 
 def check_device(p):
     with fitz.open() as pdf:
@@ -105,91 +81,78 @@ def check_device(p):
     p.wait_for_function("document.querySelector('#percent').textContent==='125%'")
     p.click('#dismiss')
     p.locator('#surface canvas').wait_for(state='detached')
-    assert p.inner_text('#scale')=='100%'
-
-def check_review(p):
-    for action,state in [('yes','Approved'),('no','Rejected'),('reset','Pending review')]:
-        p.click('#admin')
-        p.click('#'+action)
-        assert p.inner_text('#decision')==state
-        p.click('#closeDialog')
-        p.locator('article button').last.click()
-        assert p.locator('#pair button').last.is_enabled()==(action=='yes')
 
 def check(p):
+    import json
+    documents = [d for name in ('ca','cma') for d in json.loads(Path(name+'.json').read_text())['docs']]
     errors=[]
     p.on('pageerror',lambda error: errors.append(str(error)))
     p.on('console',lambda msg: errors.append(msg.text) if msg.type=='error' else None)
     p.goto(url)
-    assert p.is_visible('#original')
-    assert 'opens outside PaperRush' in p.inner_text('#official')
-    assert "Latest held" in p.inner_text("#attempt option:checked")
-    check_reader(p)
+    assert p.locator('#dashboard .card').count()==3
+    assert not p.locator('iframe,object,embed,a[download],#admin,#source').count()
+    assert not any(x in p.inner_text('body').lower() for x in ['sample','attempt shelf','paper index','admin demo'])
     check_device(p)
+    seen=set()
     for i,subjects in enumerate(expected):
-        course='CA' if i<3 else 'CMA'
-        p.get_by_role('button',name=course,exact=True).click()
+        p.get_by_role('button',name='CA' if i<3 else 'CMA',exact=True).click()
         p.select_option('#level',index=i%3)
         assert p.locator('#subject option').all_text_contents()==subjects
-        schedule=0 if i<2 else 1 if i==2 else 2
-        latest=[2,1,0][schedule]
-        terms=dates[schedule] if i!=1 else ['May 2027','January 2027',*CASES]
-        assert p.locator('#attempt option').count()==len(terms)
-        assert p.is_visible('#official')==(i==1)
-        for n,date in enumerate(terms):
-            p.select_option('#attempt',index=n)
-            assert p.input_value('#attempt')==date
-            status='Upcoming' if n<latest else 'Latest held' if n==latest else 'Earlier'
-            assert status in p.inner_text('#attempt option:checked')
-            assert bool(p.inner_text('#warning'))==(n>latest)
-            if i==1:
-                for paper in range(1,7):
-                    p.select_option('#subject',index=paper-1)
-                    assert subjects[paper-1] in p.inner_text('#originalTitle')
-                    assert date in p.inner_text('#originalTitle')
-                    assert 'PYQ' not in p.inner_text('#list')
-                    assert 'Official answer unavailable' in p.inner_text('#official')
-                    assert p.get_attribute('#source','href')=='https://www.icai.org/post/question-papers-intermediate-course'
-                    if n<2:
-                        assert not p.get_attribute('#original','href')
-                        assert 'Upcoming' in p.inner_text('#originalStatus')
-                    else:
-                        assert p.is_visible('#original')
-                        assert p.get_attribute('#original','href')==destination(date,paper)
-                        assert p.get_attribute('#original','target')=='_blank'
-                        assert 'noopener' in p.get_attribute('#original','rel')
-                        assert not p.locator('iframe,embed,object').count()
-            else:
-                assert not p.get_attribute('#original','href')
+        assert p.locator('.tag').all_text_contents()==(['PYQ','RTP','MTP'] if i<3 else ['PYQ','PTP','MQP'])
+        # Drive the real controls and check the DOM of every subject, term and series.
+        states=p.evaluate("""()=>{
+          const result=[];
+          const sel=(id,i)=>{let field=document.getElementById(id);field.selectedIndex=i;field.dispatchEvent(new Event('change'))};
+          const record=()=>result.push([document.getElementById('subject').value,document.getElementById('attempt').value,
+            Array.from(document.querySelectorAll('.card a'),a=>{
+              if(a.target!=='_blank'||!a.rel.includes('noopener')||!a.textContent.includes('Open / download original'))throw Error('link');
+              return [a.closest('.card').querySelector('.tag').textContent,a.getAttribute('href'),a.closest('.card').querySelector('.sets [aria-pressed=true]')?.textContent]
+            }),document.documentElement.scrollWidth>innerWidth]);
+          for(let n=0;n<document.getElementById('attempt').length;n++){
+            sel('attempt',n);
+            for(let j=0;j<document.getElementById('subject').length;j++){
+              sel('subject',j);
+              record();
+              for(let k=0;k<document.querySelectorAll('.sets button').length;k++){
+                document.querySelectorAll('.sets button')[k].click();record()
+              }
+            }
+          }
+          return result
+        }""")
+        for subject,term,links,overflow in states:
+            assert not overflow,(subject,term)
+            paper=subject.split()[1]
+            for kind,href,series in links:
+                doc=next(d for d in documents if d['url']==href)
+                assert doc['level']==i and doc['type']==kind
+                if kind=='MTP':
+                    assert doc['paper'] in ('all',paper,'I' if int(paper)<=3 else 'II')
+                else:
+                    assert doc['paper']==paper
+                    assert doc['term']==('Syllabus 2022' if kind=='PTP' else term)
+                if series:
+                    assert series==(doc['series'] or 'English')
+                seen.add(href)
         if i==1:
+            p.select_option('#attempt','January 2027')
+            assert 'Upcoming exam' in p.locator('.card').first.inner_text()
+            p.locator('.jump').first.click()
+            assert p.input_value('#attempt')=='September 2026'
+            p.select_option('#subject',index=0)
+            assert p.locator('.card a').first.get_attribute('href')==destination('September 2026',1)
+        if i==3:
+            p.select_option('#attempt','December 2026')
+            p.select_option('#subject',index=0)
+            p.get_by_role('button',name='Set 2').click()
+            links=p.locator('.card').last.locator('a')
+            assert links.count()==2
             p.reload()
-            assert p.get_attribute('#original','href')==destination('May 2024',6)
-        for j,label in enumerate(subjects):
-            p.select_option('#subject',index=j)
-            assert label in p.inner_text('#summary')
-            assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
-            if j in available[i]:
-                assert p.is_visible('#reader')
-                assert p.locator('article i').all_text_contents()==(['Drill','RTP','MTP'] if i<3 else ['Drill','MQP','SET'])
-                assert 'ORIGINAL SAMPLE' in p.inner_text('#paper')
-                assert 'Answer missing' in p.inner_text('#list')
-            else:
-                assert p.is_hidden('#reader') and p.is_hidden('#admin')
-                assert not p.get_attribute('#download','href')
-                assert 'No sample' in p.inner_text('#list')
-    p.reload()
-    assert expected[-1][-1] in p.inner_text('#summary')
-    assert 'June 2025' in p.inner_text('#summary')
-    p.click('#trySample')
-    assert "Earlier" in p.inner_text("#attempt option:checked")
-    check_reader(p)
-    check_review(p)
-    for _ in range(2):
-        p.click('#courses button:first-child')
-        assert expected[2][-1] in p.inner_text('#summary')
-        p.click('#courses button:last-child')
-        assert expected[3][1] in p.inner_text('#summary')
+            assert p.input_value('#subject')==subjects[0] and p.input_value('#attempt')=='December 2026'
+            assert p.locator('.sets [aria-pressed=true]').inner_text()=='Set 2'
+    assert seen=={d['url'] for d in documents},len(seen)
     assert not errors,errors
+    print(len(seen),'unique links checked')
 
 with sync_playwright() as pw:
     browser=pw.chromium.launch(executable_path=os.getenv('CHROME'))

@@ -26,8 +26,7 @@
   </header>
   <main>
     <h1>Every paper. <span>One tap.</span></h1>
-    <button id="openLocal">Open my PDF ↑</button>
-    <p>CA Intermediate past papers open on ICAI. Practice samples stay here.</p>
+    <p>Choose your exam to find original papers from ICAI and ICMAI.</p>
     <section>
       <div id="courses"></div>
       <div class="grid">
@@ -42,48 +41,16 @@
         <label>Attempt<select id="attempt"></select></label>
       </div>
     </section>
-    <p id="warning" role="status"></p>
-    <section id="official" hidden aria-label="Official ICAI papers">
-      <b id="originalTitle"></b>
-      <p id="originalStatus"></p>
-      <a id="original" target="_blank" rel="noopener noreferrer"
-        >Official ICAI PDF • opens original ↗</a
-      >
-      <a
-        id="source"
-        target="_blank"
-        rel="noopener noreferrer"
-        href="https://www.icai.org/post/question-papers-intermediate-course"
-        >ICAI paper index ↗</a
-      >
-      <div>
-        Each link opens outside PaperRush. Official answer unavailable here.
-      </div>
-    </section>
-    <div class="split">
-      <div>
-        <h2>Attempt Shelf · Practice samples</h2>
-        <p id="summary"></p>
-        <div id="hint"></div>
-        <div id="list"></div>
-      </div>
-      <section id="reader" tabindex="-1" aria-label="Sample PDF reader">
-        <div class="bar">
-          <b id="title"></b><a id="download">Download PDF ↓</a>
-        </div>
-        <div id="pair"></div>
-        <div class="tools">
-          <button id="prev" aria-label="Previous page">‹</button
-          ><output id="count"></output
-          ><button id="next" aria-label="Next page">›</button>
-          <button id="minus" aria-label="Zoom out">−</button
-          ><output id="scale"></output
-          ><button id="plus" aria-label="Zoom in">+</button>
-        </div>
-        <div id="paper"></div>
-        <button id="back">↑ Back to shelf</button>
-      </section>
+    <div class="selection">
+      <h2 id="summary"></h2>
+      <div id="scope"></div>
     </div>
+    <p id="warning"></p>
+    <div id="dashboard" aria-live="polite"></div>
+    <p id="note">
+      Links open outside PaperRush. Use your browser’s download button to save
+      the original where available.
+    </p>
     <dialog id="localReader" aria-label="Device PDF reader">
       <div class="bar">
         <b>On this device</b><button id="dismiss">Close</button>
@@ -110,22 +77,14 @@
       <div id="surface"></div>
     </dialog>
     <footer>
-      Schedule snapshot · 29 Dec 2026 · Preferences saved on this device
-      <button id="admin">Admin demo</button>
+      Independent library · Selections saved on this device<button
+        id="openLocal"
+      >
+        Open my PDF
+      </button>
     </footer>
-    <dialog>
-      <h2>Review a sample</h2>
-      <p>
-        Local simulation only. Authentication, official source checkers and
-        shared database are disconnected.
-      </p>
-      <b id="candidate"></b>
-      <p id="decision"></p>
-      <button id="yes">Approve</button> <button id="no">Reject</button>
-      <button id="reset">Reset review</button>
-      <button id="closeDialog">Close</button>
-    </dialog>
   </main>
+  <script src="catalog.js"></script>
   <script src="app.js"></script>
   <script src="local.js"></script>
 </html>

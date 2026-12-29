@@ -3,7 +3,7 @@
 Every paper. One tap.
 
 
-CA Intermediate links and independent practice samples with a private device reader. Build with Node 24 using `npm ci --omit=optional --ignore-scripts && npm run build`. Serve only the generated dist folder with `python -m http.server 8000 -d dist`. The deployment installs pinned Mozilla PDF.js from npm. Its worker, font, CMap and WASM assets are self-hosted.
+Official-source link directory for CA and CMA with a private device reader. Build with Node 24 using `npm ci --omit=optional --ignore-scripts && npm run build`. Serve only the generated dist folder with `python -m http.server 8000 -d dist`. The deployment installs pinned Mozilla PDF.js from npm. Its worker, font, CMap and WASM assets are self-hosted.
 
 ## Catalogue snapshot · 29 December 2026
 
@@ -11,9 +11,25 @@ CA Intermediate links and independent practice samples with a private device rea
 
 Selected recent and announced terms use [ICAI announcements](https://www.icai.org/category/examination-students/1), [January 2027](https://www.icai.org/post/24478), [May 2027](https://resource.cdn.icai.org/95537exam-may27announ.pdf), [ICMAI December 2026](https://cdn.icmai.in/upload/about/JournalTopic/24_20261116084109.pdf) and [earlier CMA terms](https://www.icmai.in/ClntStudents/ClntQuestionPaperList?menuId=9). The labels are fixed as of this snapshot. Recheck dates and update the latest held index with each schedule update. Term selection is independent of document availability.
 
-Four original exercise templates demonstrate eight subject selections. Practice exercises are never labeled PYQs. The 48 external links were matched to the [ICAI Intermediate index](https://www.icai.org/post/question-papers-intermediate-course) by subject number and attempt. Only a student clicking the ordinary link navigates to ICAI. No student PDF is fetched, cached or served by PaperRush. The index is a fallback if ICAI changes a destination. No official answers are linked. Preferences and review decisions use localStorage. Approve, reject or reset the third answer for a selection in Admin demo. Authentication, shared data and official checks are disconnected. The sample preview interprets a fixed set of text operators. Open my PDF renders a user-selected authorized file with PDF.js in the browser. Files are not uploaded or persisted. Use unlocked files up to 25 MB. The local canvas reader supports paging and zoom, without embedded links, interactive forms or a selectable text layer.
+## Curated links
+
+The dashboard uses ca.json and cma.json. Each record has a source key for its public institute index. The public app ships only the curated records. A student clicks an ordinary link to the original host, where browser and institute settings control downloading. PaperRush does not fetch or store these files. The footer device reader only processes a file the user selects locally.
+
+| Level | Past questions | Suggested answers | Revision or practice | Mock or model |
+|---|---|---|---|---|
+| CA Foundation | 21 including three Hindi papers, Jun 2024–Sep 2026 | 8, May and Sep 2026 | 12 RTP, May and Sep 2026 and Jan 2027 | One course model collection |
+| CA Intermediate | 48, May 2024–Sep 2026 | 12, May and Sep 2026 | 18 RTP plus one correction, May and Sep 2026 and Jan 2027 | Two model groups and Paper 3-A from May 2026 |
+| CA Final | 42, May 2024–Nov 2026 | 6, May 2026 | 12 RTP plus one correction, May and Nov 2026 | Two model groups |
+| CMA Foundation | 8, Jun and Dec 2026 | None linked | 4 PTP pairs | 16 MQP pairs |
+| CMA Intermediate | 32, Jun 2025–Dec 2026 | None linked | 8 PTP pairs | 32 MQP pairs |
+| CMA Final | 40, Jun 2025–Dec 2026 | None linked | 10 PTP pairs | 30 MQP pairs |
+
+CA mock schedules and sign-in pages are excluded. ICAI model collections are separate from timed mock series. The Foundation English and Hindi links are distinct. A suggested answer may exist without a question. Missing links do not establish that no document exists. The [ICAI mock index](https://boslive.icai.org/education_content.php?p=Mock%20Test%20Papers) did not provide verified public subject-level mock originals for the selected terms.
+
+CMA revision uses Practice Test Papers scoped to Syllabus 2022. Model Question Papers are term-specific, with sets 1 and 2 for June and December 2026 except June Final where only set 1 was verified. The model menu uses the normal public form choices Foundation, Intermediate and Final for each term. Some answer files also include the questions. For June 2026 Final Paper 20A, the link under the Final group is used. The duplicate listing before Paper 13 is omitted.
 
 ## Verification
+
 
 Install Python playwright and pymupdf. Run `playwright install chromium` or set CHROME to your local binary. Run `python live_test.py` after building for isolated tests, `python test.py` against the local HTTP server, or `python live_test.py --live` to compare public HTTPS bytes with dist and test those assets in Chromium. Run `python -m unittest -v test_checker` for offline discovery fixtures.
 
@@ -25,7 +41,7 @@ Before any live scan, record the institute's permission and applicable terms for
 
 After permission, the maintainer can run `python checker.py --authorized ICAI` or substitute ICMAI on a private machine. The ignored .review folder contains local pending metadata with owner-only permissions on POSIX. Keep it outside backups shared with others. Compare the last successful snapshot, check titles and URLs as untrusted text and verify course, syllabus, paper, attempt, answer pairing and licensing independently. Missing links need review. Failed checks preserve previous records as unverified. After 30 days without a sighting they become stale. A changed title on the same URL replaces the pending title. Keep a private decision log. No public artefacts, issues, automatic approval or student ingestion are implemented.
 
-The Actions job runs offline fixture tests on main pushes and daily at 02:37 UTC. Push events never scan live sources. For private review, review_groups accepts explicitly tagged records. Supply institute, syllabus, level, attempt, paper, type, language, series and set with explicit N/A for inapplicable fields. The helper keeps aggregates outside the subject menu, excludes notices and never fills missing roles from a different key. It is separate from raw index parsing. Live checks are disabled unless repository administrators set PAPERRUSH_ICAI_METADATA or PAPERRUSH_ICMAI_METADATA to permitted for the corresponding approved source. Remove the variable before expiry. Scheduled checks log only success or a generic review flag, discard candidates and have read-only permissions. To review privately, run the local mode instead of a scheduled scan that day. Do not put candidate reports, agreements or private keys in this public repo. The demo buttons are unrelated to approval. A real release requires authenticated maintainer review through GitHub, protected branches, independent code review and an explicit approved-only export separate from this checker.
+The Actions job runs offline fixture tests on main pushes and daily at 02:37 UTC. Push events never scan live sources. For private review, review_groups accepts explicitly tagged records. Supply institute, syllabus, level, attempt, paper, type, language, series and set with explicit N/A for inapplicable fields. The helper keeps aggregates outside the subject menu, excludes notices and never fills missing roles from a different key. It is separate from raw index parsing. Live checks are disabled unless repository administrators set PAPERRUSH_ICAI_METADATA or PAPERRUSH_ICMAI_METADATA to permitted for the corresponding approved source. Remove the variable before expiry. Scheduled checks log only success or a generic review flag, discard candidates and have read-only permissions. To review privately, run the local mode instead of a scheduled scan that day. Do not put candidate reports, agreements or private keys in this public repo. A real release requires authenticated maintainer review through GitHub, protected branches, independent code review and an explicit approved-only export separate from this checker.
 
 ## Before official publication
 

@@ -1,0 +1,2819 @@
+{
+  "sources": {
+    "qp": "https://icmai.in/ClntStudents/ClntQuestionPaperList?menuId=29",
+    "cj": "https://icmai.in/ClntStudents/ClntQuestionPaperList?menuId=1",
+    "c25": "https://icmai.in/ClntStudents/ClntQuestionPaperList?menuId=2",
+    "cj25": "https://icmai.in/ClntStudents/ClntQuestionPaperList?menuId=3",
+    "pt": "https://www.icmai.in/ClntStudents/Practice_TestPaper/1",
+    "pt2": "https://www.icmai.in/ClntStudents/Practice_TestPaper/2",
+    "pt3": "https://www.icmai.in/ClntStudents/Practice_TestPaper/3",
+    "mq": "https://www.icmai.in/ClntStudents/ClntMQPList",
+    "mi": "https://www.icmai.in/ClntStudents/ClntMQPList",
+    "mf": "https://www.icmai.in/ClntStudents/ClntMQPList",
+    "mjun": "https://www.icmai.in/ClntStudents/ClntMQPList",
+    "miJ": "https://www.icmai.in/ClntStudents/ClntMQPList",
+    "mfJ": "https://www.icmai.in/ClntStudents/ClntMQPList"
+  },
+  "docs": [
+    {
+      "level": 3,
+      "term": "December 2026",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/December_2026/Syllabus_2022/299b4eef-fc4c-4a69-9522-b2f7e4986510_FBLC_P1_DEC_2026.pdf",
+      "src": "qp"
+    },
+    {
+      "level": 3,
+      "term": "December 2026",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/December_2026/Syllabus_2022/a6cef5a5-63ad-46f1-8b89-75f047a7c11c_FFCA_P2_DEC_2026.pdf",
+      "src": "qp"
+    },
+    {
+      "level": 3,
+      "term": "December 2026",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/December_2026/Syllabus_2022/5b477b43-f6fa-4e5a-a1a0-478ae0b60915_FBMS_P3_DEC_2026.pdf",
+      "src": "qp"
+    },
+    {
+      "level": 3,
+      "term": "December 2026",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/December_2026/Syllabus_2022/466b1785-eb04-4d64-b2ae-fb733329d5eb_FBEM_P4_DEC_2026.pdf",
+      "src": "qp"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "PYQ",
+      "paper": "5",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/December_2026/Syllabus_2022/c6133ed9-9b37-48c2-b94f-cf705a8b7e88_QP_P_5_DEC_2026.pdf",
+      "src": "qp"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "PYQ",
+      "paper": "6",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/December_2026/Syllabus_2022/ac7f2367-e4c5-4c69-9bef-b3691de01260_QP_P_6_DEC_2026.pdf",
+      "src": "qp"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "PYQ",
+      "paper": "7",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/December_2026/Syllabus_2022/b291930f-5a83-4d54-991c-a22e07c8af73_QP_P-7_DEC%202026.pdf",
+      "src": "qp"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "PYQ",
+      "paper": "8",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/December_2026/Syllabus_2022/4be4ae42-1653-447e-98f7-1a004e495db3_QP_P_8_DEC_2026.pdf",
+      "src": "qp"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "PYQ",
+      "paper": "9",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/December_2026/Syllabus_2022/3daa8f87-46aa-42b6-917c-0fc7f47b7bc8_QP_P_9_DEC_2026.pdf",
+      "src": "qp"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "PYQ",
+      "paper": "10",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/December_2026/Syllabus_2022/1b3be076-9b70-4535-946b-2d468a036667_QP_P_10_DEC_2026.pdf",
+      "src": "qp"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "PYQ",
+      "paper": "11",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/December_2026/Syllabus_2022/c8aa5687-8512-4178-ad91-e546b1a4aa01_QP_P-11_DEC%202026.pdf",
+      "src": "qp"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "PYQ",
+      "paper": "12",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/December_2026/Syllabus_2022/fe5f3bba-7b75-4ba8-b8cf-159d557f5d32_QP_P_12_DEC_2026.pdf",
+      "src": "qp"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "PYQ",
+      "paper": "13",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/December_2026/Syllabus_2022/33bf8134-3800-45b0-842a-dffd9537b214_QP_P_13_DEC_2026.pdf",
+      "src": "qp"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "PYQ",
+      "paper": "14",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/December_2026/Syllabus_2022/62750c22-6aac-4e7e-8537-68f1a27b4b5b_QP_P_14_DEC_2026.pdf",
+      "src": "qp"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "PYQ",
+      "paper": "15",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/December_2026/Syllabus_2022/fe4887ef-4089-4380-bb9c-d358f5ae0dbc_QP_P-15_DEC%202026.pdf",
+      "src": "qp"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "PYQ",
+      "paper": "16",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/December_2026/Syllabus_2022/81960249-9ef8-417b-b21b-fd2570c6b3a9_QP_P-16_DEC%202026.pdf",
+      "src": "qp"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "PYQ",
+      "paper": "17",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/December_2026/Syllabus_2022/2cdd0142-4b8a-4f6a-aad5-2503c18538d5_QP_P_17_DEC_2026.pdf",
+      "src": "qp"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "PYQ",
+      "paper": "18",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/December_2026/Syllabus_2022/573f3c99-808f-45da-915a-f2a1666bfa6a_QP_P_18_DEC_2026.pdf",
+      "src": "qp"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "PYQ",
+      "paper": "19",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/December_2026/Syllabus_2022/0c2b04ab-aede-45e9-9e3a-662f19b09d3c_QP_P-19_DEC%202026.pdf",
+      "src": "qp"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "PYQ",
+      "paper": "20C",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/December_2026/Syllabus_2022/05786951-cf63-4348-b289-04d8b73539cd_QP_P20_C_D26.pdf",
+      "src": "qp"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "PYQ",
+      "paper": "20B",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/December_2026/Syllabus_2022/8f537b6c-3c6b-402e-83c0-b2d3616048be_QP_P20_B_D26.pdf",
+      "src": "qp"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "PYQ",
+      "paper": "20A",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/December_2026/Syllabus_2022/811fc8bb-6095-4d44-9110-d4a9034d46cb_QP_P20_A_D26.pdf",
+      "src": "qp"
+    },
+    {
+      "level": 3,
+      "term": "June 2026",
+      "type": "PYQ",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/June_2026/Syllabus_2022/3b8fe5f1-b08d-4222-a8a1-86bd5307039f_P01_FBLC_JUNE_2026.pdf",
+      "src": "cj"
+    },
+    {
+      "level": 3,
+      "term": "June 2026",
+      "type": "PYQ",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/June_2026/Syllabus_2022/02a0b19c-5185-47ef-a47d-19e66e0d0f7f_P02_FFCA_JUNE_2026.pdf",
+      "src": "cj"
+    },
+    {
+      "level": 3,
+      "term": "June 2026",
+      "type": "PYQ",
+      "paper": "3",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/June_2026/Syllabus_2022/c32c5da7-5942-4f6c-94cb-f8b45fd99c93_P03_FBMS_JUNE%202026.pdf",
+      "src": "cj"
+    },
+    {
+      "level": 3,
+      "term": "June 2026",
+      "type": "PYQ",
+      "paper": "4",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/June_2026/Syllabus_2022/e7e4124f-5350-41b7-ad53-cf6a43151377_P04_FBEM_JUNE_2026.pdf",
+      "src": "cj"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "PYQ",
+      "paper": "5",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/P5_BLE_JUNE_2026.pdf",
+      "src": "cj"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "PYQ",
+      "paper": "6",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/June_2026/Syllabus_2022/19446e10-cbac-4319-9213-f998774f5e2d_P6_FA_JUNE2026_20260614075628.pdf",
+      "src": "cj"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "PYQ",
+      "paper": "7",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/June_2026/Syllabus_2022/cd6d8855-ec5a-465b-bec9-19d335fe3be9_P_7_20260615183139.pdf",
+      "src": "cj"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "PYQ",
+      "paper": "8",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/June_2026/Syllabus_2022/0f375d51-1422-4836-b345-6e8f630994f3_P-8.pdf",
+      "src": "cj"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "PYQ",
+      "paper": "9",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/P9_OMSM_JUNE2026.pdf",
+      "src": "cj"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "PYQ",
+      "paper": "10",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/June_2026/Syllabus_2022/ae67ba2d-07b3-46fc-973e-dca79c734383_P10_CAA_JUNE_2026_20260615100910.pdf",
+      "src": "cj"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "PYQ",
+      "paper": "11",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/June_2026/Syllabus_2022/33b18f78-f453-4fdd-8282-af4cf28547ee_P11_FMDA_JUNE_2026_20260616173541.pdf",
+      "src": "cj"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "PYQ",
+      "paper": "12",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/June_2026/Syllabus_2022/991788da-bad3-446f-8e18-888edbf27959_P12_CAA_JUNE%202026.pdf",
+      "src": "cj"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "PYQ",
+      "paper": "13",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/P13_CEL_JUNE_2026.pdf",
+      "src": "cj"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "PYQ",
+      "paper": "14",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/June_2026/Syllabus_2022/9936d0ae-2167-43ed-82e4-da8734566506_P14_SFM_JUNE_2026_2026.pdf",
+      "src": "cj"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "PYQ",
+      "paper": "15",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/June_2026/Syllabus_2022/ed7fa64c-f474-424e-b868-c42bd048d350_P15_DIT_JUNE_2026_20260615134226.pdf",
+      "src": "cj"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "PYQ",
+      "paper": "16",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/June_2026/Syllabus_2022/a89e3e4d-fc63-40dd-8361-f027eb548b54_P-16.pdf",
+      "src": "cj"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "PYQ",
+      "paper": "17",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/P17_CMAD_JUNE_2026.pdf",
+      "src": "cj"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "PYQ",
+      "paper": "18",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/June_2026/Syllabus_2022/0e22457f-46a8-40b7-82f4-8724ac278056_P18_CFR_JUNE2026_20260614141145.pdf",
+      "src": "cj"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "PYQ",
+      "paper": "19",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/June_2026/Syllabus_2022/838b1ae2-86e1-440d-ab26-cd7640504e6e_P-19_20260616173520.pdf",
+      "src": "cj"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "PYQ",
+      "paper": "20A",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/June_2026/Syllabus_2022/6527ba99-87ea-4908-8a79-f4e4eb681451_P20A_SPMBV_JUNE%202026.pdf",
+      "src": "cj"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "PYQ",
+      "paper": "20B",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/June_2026/Syllabus_2022/503a67b6-6dee-4efe-b2f7-a910df587ec4_P20B_RMBI_JUNE%202026.pdf",
+      "src": "cj"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "PYQ",
+      "paper": "20C",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/June_2026/Syllabus_2022/b6d4a4f6-7597-4f7c-839d-a8cc3872bacc_P20C_ENTS_JUNE%202026.pdf",
+      "src": "cj"
+    },
+    {
+      "level": 4,
+      "term": "December 2025",
+      "type": "PYQ",
+      "paper": "5",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/Dec25/Paper5.pdf",
+      "src": "c25"
+    },
+    {
+      "level": 4,
+      "term": "December 2025",
+      "type": "PYQ",
+      "paper": "6",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/Dec25/Paper6.pdf",
+      "src": "c25"
+    },
+    {
+      "level": 4,
+      "term": "December 2025",
+      "type": "PYQ",
+      "paper": "7",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/Dec25/Paper7.pdf",
+      "src": "c25"
+    },
+    {
+      "level": 4,
+      "term": "December 2025",
+      "type": "PYQ",
+      "paper": "8",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/Dec25/Paper8.pdf",
+      "src": "c25"
+    },
+    {
+      "level": 4,
+      "term": "December 2025",
+      "type": "PYQ",
+      "paper": "9",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/Dec25/Paper9.pdf",
+      "src": "c25"
+    },
+    {
+      "level": 4,
+      "term": "December 2025",
+      "type": "PYQ",
+      "paper": "10",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/Dec25/Paper10.pdf",
+      "src": "c25"
+    },
+    {
+      "level": 4,
+      "term": "December 2025",
+      "type": "PYQ",
+      "paper": "11",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/Dec25/Paper11.pdf",
+      "src": "c25"
+    },
+    {
+      "level": 4,
+      "term": "December 2025",
+      "type": "PYQ",
+      "paper": "12",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/Dec25/Paper12.pdf",
+      "src": "c25"
+    },
+    {
+      "level": 5,
+      "term": "December 2025",
+      "type": "PYQ",
+      "paper": "13",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/Dec25/Paper13.pdf",
+      "src": "c25"
+    },
+    {
+      "level": 5,
+      "term": "December 2025",
+      "type": "PYQ",
+      "paper": "14",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/Dec25/Paper14.pdf",
+      "src": "c25"
+    },
+    {
+      "level": 5,
+      "term": "December 2025",
+      "type": "PYQ",
+      "paper": "15",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/Dec25/Paper15.pdf",
+      "src": "c25"
+    },
+    {
+      "level": 5,
+      "term": "December 2025",
+      "type": "PYQ",
+      "paper": "16",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/Dec25/Paper16.pdf",
+      "src": "c25"
+    },
+    {
+      "level": 5,
+      "term": "December 2025",
+      "type": "PYQ",
+      "paper": "17",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/Dec25/Paper17.pdf",
+      "src": "c25"
+    },
+    {
+      "level": 5,
+      "term": "December 2025",
+      "type": "PYQ",
+      "paper": "18",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/Dec25/Paper18.pdf",
+      "src": "c25"
+    },
+    {
+      "level": 5,
+      "term": "December 2025",
+      "type": "PYQ",
+      "paper": "19",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/Dec25/Paper19.pdf",
+      "src": "c25"
+    },
+    {
+      "level": 5,
+      "term": "December 2025",
+      "type": "PYQ",
+      "paper": "20A",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/Dec25/Paper20A.pdf",
+      "src": "c25"
+    },
+    {
+      "level": 5,
+      "term": "December 2025",
+      "type": "PYQ",
+      "paper": "20B",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/Dec25/Paper20B.pdf",
+      "src": "c25"
+    },
+    {
+      "level": 5,
+      "term": "December 2025",
+      "type": "PYQ",
+      "paper": "20C",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/Dec25/Paper20C.pdf",
+      "src": "c25"
+    },
+    {
+      "level": 4,
+      "term": "June 2025",
+      "type": "PYQ",
+      "paper": "5",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/June25/Paper5.pdf",
+      "src": "cj25"
+    },
+    {
+      "level": 4,
+      "term": "June 2025",
+      "type": "PYQ",
+      "paper": "6",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/June25/Paper6.pdf",
+      "src": "cj25"
+    },
+    {
+      "level": 4,
+      "term": "June 2025",
+      "type": "PYQ",
+      "paper": "7",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/June25/Paper7.pdf",
+      "src": "cj25"
+    },
+    {
+      "level": 4,
+      "term": "June 2025",
+      "type": "PYQ",
+      "paper": "8",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/June25/Paper8.pdf",
+      "src": "cj25"
+    },
+    {
+      "level": 4,
+      "term": "June 2025",
+      "type": "PYQ",
+      "paper": "9",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/June25/Paper9.pdf",
+      "src": "cj25"
+    },
+    {
+      "level": 4,
+      "term": "June 2025",
+      "type": "PYQ",
+      "paper": "10",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/June25/Paper10.pdf",
+      "src": "cj25"
+    },
+    {
+      "level": 4,
+      "term": "June 2025",
+      "type": "PYQ",
+      "paper": "11",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/June25/Paper11.pdf",
+      "src": "cj25"
+    },
+    {
+      "level": 4,
+      "term": "June 2025",
+      "type": "PYQ",
+      "paper": "12",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/June25/Paper12.pdf",
+      "src": "cj25"
+    },
+    {
+      "level": 5,
+      "term": "June 2025",
+      "type": "PYQ",
+      "paper": "13",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/June25/Paper13.pdf",
+      "src": "cj25"
+    },
+    {
+      "level": 5,
+      "term": "June 2025",
+      "type": "PYQ",
+      "paper": "14",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/June25/Paper14.pdf",
+      "src": "cj25"
+    },
+    {
+      "level": 5,
+      "term": "June 2025",
+      "type": "PYQ",
+      "paper": "15",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/June25/Paper15.pdf",
+      "src": "cj25"
+    },
+    {
+      "level": 5,
+      "term": "June 2025",
+      "type": "PYQ",
+      "paper": "16",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/June25/Paper16.pdf",
+      "src": "cj25"
+    },
+    {
+      "level": 5,
+      "term": "June 2025",
+      "type": "PYQ",
+      "paper": "17",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/June25/Paper17.pdf",
+      "src": "cj25"
+    },
+    {
+      "level": 5,
+      "term": "June 2025",
+      "type": "PYQ",
+      "paper": "18",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/June25/Paper18.pdf",
+      "src": "cj25"
+    },
+    {
+      "level": 5,
+      "term": "June 2025",
+      "type": "PYQ",
+      "paper": "19",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/June25/Paper19.pdf",
+      "src": "cj25"
+    },
+    {
+      "level": 5,
+      "term": "June 2025",
+      "type": "PYQ",
+      "paper": "20A",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/June25/Paper20A.pdf",
+      "src": "cj25"
+    },
+    {
+      "level": 5,
+      "term": "June 2025",
+      "type": "PYQ",
+      "paper": "20B",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/June25/Paper20B.pdf",
+      "src": "cj25"
+    },
+    {
+      "level": 5,
+      "term": "June 2025",
+      "type": "PYQ",
+      "paper": "20C",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/QuestionPaper/syllabus2022/June25/Paper20C.pdf",
+      "src": "cj25"
+    },
+    {
+      "level": 3,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "1",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Foundation/Paper1.pdf",
+      "src": "pt"
+    },
+    {
+      "level": 3,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "1",
+      "role": "Answer",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Foundation/AnswerPaper1.pdf",
+      "src": "pt"
+    },
+    {
+      "level": 3,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "2",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Foundation/Paper2.pdf",
+      "src": "pt"
+    },
+    {
+      "level": 3,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "2",
+      "role": "Answer",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Foundation/AnswerPaper2.pdf",
+      "src": "pt"
+    },
+    {
+      "level": 3,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "3",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Foundation/Paper3.pdf",
+      "src": "pt"
+    },
+    {
+      "level": 3,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "3",
+      "role": "Answer",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Foundation/AnswerPaper3.pdf",
+      "src": "pt"
+    },
+    {
+      "level": 3,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "4",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Foundation/Paper4.pdf",
+      "src": "pt"
+    },
+    {
+      "level": 3,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "4",
+      "role": "Answer",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Foundation/AnswerPaper4.pdf",
+      "src": "pt"
+    },
+    {
+      "level": 4,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "5",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Inter/Paper5.pdf",
+      "src": "pt2"
+    },
+    {
+      "level": 4,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "5",
+      "role": "Answer",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Inter/PTP_Answer_Paper_5_Syllabus2022_June2026_Set_1.pdf",
+      "src": "pt2"
+    },
+    {
+      "level": 4,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "6",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Inter/Paper6.pdf",
+      "src": "pt2"
+    },
+    {
+      "level": 4,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "6",
+      "role": "Answer",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Inter/AnswerPaper6.pdf",
+      "src": "pt2"
+    },
+    {
+      "level": 4,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "7",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Inter/Paper7.pdf",
+      "src": "pt2"
+    },
+    {
+      "level": 4,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "7",
+      "role": "Answer",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Inter/AnswerPaper7.pdf",
+      "src": "pt2"
+    },
+    {
+      "level": 4,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "8",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Inter/Paper8.pdf",
+      "src": "pt2"
+    },
+    {
+      "level": 4,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "8",
+      "role": "Answer",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Inter/AnswerPaper8.pdf",
+      "src": "pt2"
+    },
+    {
+      "level": 4,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "9",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Inter/Paper9.pdf",
+      "src": "pt2"
+    },
+    {
+      "level": 4,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "9",
+      "role": "Answer",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Inter/AnswerPaper9.pdf",
+      "src": "pt2"
+    },
+    {
+      "level": 4,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "10",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Inter/Paper10.pdf",
+      "src": "pt2"
+    },
+    {
+      "level": 4,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "10",
+      "role": "Answer",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Inter/AnswerPaper10.pdf",
+      "src": "pt2"
+    },
+    {
+      "level": 4,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "11",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Inter/Paper11.pdf",
+      "src": "pt2"
+    },
+    {
+      "level": 4,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "11",
+      "role": "Answer",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Inter/AnswerPaper11.pdf",
+      "src": "pt2"
+    },
+    {
+      "level": 4,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "12",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Inter/Paper12.pdf",
+      "src": "pt2"
+    },
+    {
+      "level": 4,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "12",
+      "role": "Answer",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Inter/PTP_Answer_Paper_12_June2026_Syllabus2022.pdf",
+      "src": "pt2"
+    },
+    {
+      "level": 5,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "13",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Final/Paper13.pdf",
+      "src": "pt3"
+    },
+    {
+      "level": 5,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "13",
+      "role": "Answer",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Final/AnswerPaper13.pdf",
+      "src": "pt3"
+    },
+    {
+      "level": 5,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "14",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Final/Paper14.pdf",
+      "src": "pt3"
+    },
+    {
+      "level": 5,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "14",
+      "role": "Answer",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Final/AnswerPaper14.pdf",
+      "src": "pt3"
+    },
+    {
+      "level": 5,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "15",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Final/Paper15.pdf",
+      "src": "pt3"
+    },
+    {
+      "level": 5,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "15",
+      "role": "Answer",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Final/AnswerPaper15.pdf",
+      "src": "pt3"
+    },
+    {
+      "level": 5,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "16",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Final/Paper16.pdf",
+      "src": "pt3"
+    },
+    {
+      "level": 5,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "16",
+      "role": "Answer",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Final/AnswerPaper16.pdf",
+      "src": "pt3"
+    },
+    {
+      "level": 5,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "17",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Final/Paper17.pdf",
+      "src": "pt3"
+    },
+    {
+      "level": 5,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "17",
+      "role": "Answer",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Final/AnswerPaper17.pdf",
+      "src": "pt3"
+    },
+    {
+      "level": 5,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "18",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Final/Paper18.pdf",
+      "src": "pt3"
+    },
+    {
+      "level": 5,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "18",
+      "role": "Answer",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Final/AnswerPaper18.pdf",
+      "src": "pt3"
+    },
+    {
+      "level": 5,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "19",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Final/Paper19.pdf",
+      "src": "pt3"
+    },
+    {
+      "level": 5,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "19",
+      "role": "Answer",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Final/AnswerPaper19.pdf",
+      "src": "pt3"
+    },
+    {
+      "level": 5,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "20A",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Final/Paper20A.pdf",
+      "src": "pt3"
+    },
+    {
+      "level": 5,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "20A",
+      "role": "Answer",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Final/PTP_Answer_Paper__Final_20A_Set_1_June2026.pdf",
+      "src": "pt3"
+    },
+    {
+      "level": 5,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "20B",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Final/Paper20B.pdf",
+      "src": "pt3"
+    },
+    {
+      "level": 5,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "20B",
+      "role": "Answer",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Final/AnswerPaper20B.pdf",
+      "src": "pt3"
+    },
+    {
+      "level": 5,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "20C",
+      "role": "Question",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Final/Paper20C.pdf",
+      "src": "pt3"
+    },
+    {
+      "level": 5,
+      "term": "Syllabus 2022",
+      "type": "PTP",
+      "paper": "20C",
+      "role": "Answer",
+      "series": "",
+      "url": "https://cdn.icmai.in/upload/students/Practice-Test-Paper/Syl2022/Final/AnswerPaper20C.pdf",
+      "src": "pt3"
+    },
+    {
+      "level": 3,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "1",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Foundation/MQP_Paper%201_December%2026_Syllabus%202022_Set%201_Uploading_2026.pdf",
+      "src": "mq"
+    },
+    {
+      "level": 3,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "1",
+      "role": "Question & answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Foundation/Q&A_MQP_Paper%201_December%2026_Syllabus%202022_Set%201_Uploading_20261113164009.pdf",
+      "src": "mq"
+    },
+    {
+      "level": 3,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "1",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Foundation/MQP_Paper%201_December%2026_Syllabus%202022_Set%202_2026.pdf",
+      "src": "mq"
+    },
+    {
+      "level": 3,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "1",
+      "role": "Answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Foundation/Answer%20to%20MQP_Paper%201_December%2026_Syllabus%202022_Set2_20261118154600.pdf",
+      "src": "mq"
+    },
+    {
+      "level": 3,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "2",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Foundation/473ce4d7-6bb4-4f0f-9a02-148b045cda9d_MQP_Paper%202_December%2026_Syllabus%202022_Set%201.pdf",
+      "src": "mq"
+    },
+    {
+      "level": 3,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "2",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Foundation/Answer%20to%20MQP_Paper%202_December%2026_Syllabus%202022_Set%201_Uploading_20261113164649.pdf",
+      "src": "mq"
+    },
+    {
+      "level": 3,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "2",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Foundation/254630b3-9901-4ec5-86c8-ae0f0544c1d0_MQP_Paper%202_December%2026_Syllabus%202022_Set%202.pdf",
+      "src": "mq"
+    },
+    {
+      "level": 3,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "2",
+      "role": "Answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Foundation/b6ecad1e-5b33-4889-94c7-923f9f790769_Answer%20to%20MQP_Paper%202_December%2026_Syllabus%202022_Set2.pdf",
+      "src": "mq"
+    },
+    {
+      "level": 3,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "3",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Foundation/573a025f-9836-4d05-91c1-1e0bcc4a7814_Q_MQP_Paper%203_Syl22_Dec2026_Set1_Uploading.pdf",
+      "src": "mq"
+    },
+    {
+      "level": 3,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "3",
+      "role": "Question & answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Foundation/Q&A_MQP_Paper%203_Syllabus%2022_Dec2026_Set%201_Uploading_20261113170341.pdf",
+      "src": "mq"
+    },
+    {
+      "level": 3,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "3",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Foundation/65cd9e21-1064-4f93-8b71-7244da6b0e4b_MQP_Paper%203_December%2026_Syllabus%202022_Set%202.pdf",
+      "src": "mq"
+    },
+    {
+      "level": 3,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "3",
+      "role": "Answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Foundation/2422cc1a-097e-4cdd-85e7-df3272bce75a_Answer%20to%20MQP_Paper%203_December%2026_Syllabus%202022_Set2.pdf",
+      "src": "mq"
+    },
+    {
+      "level": 3,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "4",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Foundation/505feb49-07d2-47f8-b9f2-ade5d28bfaff_MQP_Paper%204_December%2026_Syllabus%202022_Set%201_Uploading.pdf",
+      "src": "mq"
+    },
+    {
+      "level": 3,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "4",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Foundation/Answer%20to%20MQP_Paper%204_December%2026_Syllabus%202022_Set1_Uploading_20261113170902.pdf",
+      "src": "mq"
+    },
+    {
+      "level": 3,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "4",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Foundation/da4547ab-af63-44e8-bcdb-22442ec05cc7_MQP_Paper%204_December%2026_Syllabus%202022_Set%202.pdf",
+      "src": "mq"
+    },
+    {
+      "level": 3,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "4",
+      "role": "Answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Foundation/36c9e03a-52f0-4b21-9d69-7069f7d432e7_Answer%20to%20MQP_Paper%204_December%2026_Syllabus%202022_Set2.pdf",
+      "src": "mq"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "5",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/de9f9343-71a5-481e-bf99-76aab227c741_MQP_Paper%205_Syllabus%2022_Dec2026_Set1.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "5",
+      "role": "Question & answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/Q&A_MQP_Paper%205_Syllabus%2022_Dec2026_Set1_Uploading_20261113171810.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "5",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/e9d7431e-ec86-4bd7-9cd4-511fc5316841_MQP_Paper%205_Syllabus%2022_Dec2026_Set2.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "5",
+      "role": "Question & answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/183272f6-8926-4bcf-a722-792dcaa2ba0c_Q&A_MQP_Paper%205_Syllabus%2022_Dec2026_Set2.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "6",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/bced32c8-eec5-40af-a50b-d27de92338e9_Q_MQP_Paper%206_Syl22_Dec2026_Set1_Uploading.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "6",
+      "role": "Question & answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/Q&A_MQP_Paper%206_Syllabus%2022_Dec2026_Set1_Uploading_20261113172310.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "6",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/8cd4b94c-e9af-495d-af44-d333e0c0ab6e_MQP_Paper%206_Syllabus%2022_Dec2026_Set%202.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "6",
+      "role": "Question & answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/5dc5c852-1245-43f1-971b-319ebe06e447_MQP%20Q&A_Paper%206_Syllabus%2022_Dec2026_Set%202.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "7",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/39f98dd8-0007-4f8b-914b-50c97fd976d5_MQP_Paper%207_Syllabus%2022_Dec2026_Set1.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "7",
+      "role": "Question & answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/Q&A_MQP_Paper%207_Syllabus%2022_Dec2026_Set1)_Uploading_20261114130318.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "7",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/27f5c575-5e96-4f22-a299-33b030f5f621_MQP_Paper%207_Syllabus%2022_Dec2026_Set%202.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "7",
+      "role": "Question & answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/34cdc5ff-8f91-47c0-b53c-287ecf003fea_MQP%20Q&A_Paper%207_Syllabus%2022_Dec2026_Set%202.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "8",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/fb19a524-665b-44d0-b86f-4dd883bb6061_MQP_Paper%208_Syllabus%2022_Dec2026_Set1.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "8",
+      "role": "Question & answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/Q&A_MQP_Paper%208_Syllabus%2022_Dec2026_Set1_Uploading_20261114140111.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "8",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/11cde9c1-e4b3-43d6-b8a8-e8c2e2aa2073_MQP_Paper%208_Syllabus%2022_Dec2026_Set%202.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "8",
+      "role": "Question & answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/b6b237e0-5b0b-4e78-ac62-8fa6ead393a3_MQP%20Q&A_Paper%208_Syllabus%2022_Dec2026_Set%202.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "9",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/7a6a508c-4a80-4def-89fa-302d48260024_MQP_Paper%209_Syllabus%2022_Dec2026_Set1_Uploading.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "9",
+      "role": "Question & answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/Q&A_MQP_Paper%209_Syllabus%2022_Dec2026_Set1_Uploading_20261114160413.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "9",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/99bde2d8-33f0-4936-9667-0b2a137719b2_MQP_Paper%209_Syllabus%2022_Dec2026_Set%202.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "9",
+      "role": "Question & answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/bc5808e2-18d1-4012-8e21-e2654498ef4c_MQP%20Q&A_Paper%209_Syllabus%2022_Dec2026_Set%202.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "10",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/7e45d5f1-18a8-4014-a194-23aad36799fd_MQP%20Set%201%20of%20Paper%2010.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "10",
+      "role": "Question & answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/Q&A_MQP_Paper%2010_Syllabus%2022_Dec2026_Set1_Uploading_20261114141728.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "10",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/5094d032-bf41-45f8-a23c-3571a29ad822_MQP_Paper%2010_Set%202_Dec%2026.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "10",
+      "role": "Question & answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/7b9cb55d-5b32-49e0-83e9-252c34e5a954_MQP%20Q&A_Paper%2010_Set%202_Dec%2026.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "11",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/9ea1f65b-ca05-41f9-bc0a-2225997f2dd1_MQP_Paper%2011_Syllabus%2022_Dec2026_Set%201.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "11",
+      "role": "Question & answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/Q&A_MQP_Paper%2011_Syllabus%2022_Dec2026_Set%201_Uploading_20261114142307.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "11",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/cab48490-44be-4c89-9a78-ec8d920d22e6_MQP_Paper%2011_Syl%2022_Dec2026_Set%202.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "11",
+      "role": "Question & answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/05ca8986-59d8-49b4-95b5-025ec8d7da30_Q&A_MQP_Paper%2011_Syl%2022_Dec2026_Set%202.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "12",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/ccb10d36-bd86-4cd7-963d-d8eda747965b_Q_MQP_Paper%2012_Syl22_Dec2026_Set1_Uploading.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "12",
+      "role": "Question & answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/Q&A_MQP_Paper%2012_Syllabus%2022_Dec2026_Set1_Uploading_20261114143618.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "12",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/9a710b34-a6ac-4edb-bfd7-b17f4e58932b_Question_MQP_Paper%2012_Syllabus%2022_Dec2026_Set2.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 4,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "12",
+      "role": "Question & answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Intermediate/1240af8e-ffa4-41ad-a04b-210b1e5d0f04_Q&A_MQP_Paper%2012_Syllabus%2022_Dec2026_Set2.pdf",
+      "src": "mi"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "13",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/06cf193d-db0a-4198-acc7-ec005a040442_MQP_Paper%2013_Syl%2022_Dec2026_Set%201.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "13",
+      "role": "Question & answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/Q&A_MQP_Paper%2013_Syl%2022_Dec2026_Set%201_Uploading_20261114144223.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "13",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/1c5e603e-1505-4ae7-9d94-f5cc3ce77bf3_MQP_Paper%2013_Syl%2022_Dec2025_Set%202.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "13",
+      "role": "Question & answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/b3ae5821-9fdd-4678-99c9-611e94754411_MQP%20Q&A_Paper%2013_Syl%2022_Dec2025_Set%202.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "14",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/0c44d752-d3f9-4094-a8c4-aa5d7127f4fe_MQP_Paper%2014_Syl%2022_Dec2026_Set%201_Uploading.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "14",
+      "role": "Question & answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/Q&A_MQP_Paper%2014_Syl%2022_Dec2026_Set%201_Uploading_20261114144804.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "14",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/b2df4ac0-5990-4f8a-a006-ff9d32f438f1_MQP_Paper%2014_Syl%2022_Dec2026_Set%202%20(1).pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "14",
+      "role": "Question & answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/0e94163e-888b-47c9-9dca-b2840bb4ea4f_Q&A_MQP_Paper%2014_Syl%2022_Dec2026_Set%202.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "15",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/4566c99b-d117-4aa9-82ad-44ab6c6cc659_MQP_Paper%2015_Syl%2022_Dec2026_Set%201.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "15",
+      "role": "Question & answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/Q&A_MQP_Paper%2015_Syl%2022_Dec2026_Set%201_Uploading_20261114145529.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "15",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/f3460e19-4343-4975-873c-ab6c4e5eb4c5_MQP_Paper%2015_Syl%2022_Dec2026_Set%202.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "15",
+      "role": "Question & answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/c0385e2f-a9e8-465d-b174-f5dc1d3fb6c7_Q&A_MQP_Paper%2015_Syl%2022_Dec2026_Set%202.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "16",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/f6313406-ffa7-4fff-aea4-dd44d4a56a4c_MQP_Paper%2016_Syl%2022_Dec2026_Set%201.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "16",
+      "role": "Question & answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/Q&A_MQP_Paper%2016_Syl%2022_Dec2026_Set%201_Uploading_20261114150159.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "16",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/1d1d46d8-95cd-4f4b-82b6-46eee8f0266b_MQP_Paper%2016_Syl%2022_Dec2026_Set%202.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "16",
+      "role": "Question & answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/9022cce2-c00a-45c0-92ea-bc98449ae25a_Q&A%20MQP_Paper%2016_Syl%2022_Dec2026_Set%202.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "17",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/57879fb6-12a2-4142-9c30-38ac8a03c9b4_MQP%20Set%201%20of%20Paper%2017.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "17",
+      "role": "Question & answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/Q&A_MQP_Paper%2017_Syl22_Dec2026_Set1_Uploading_20261114152152.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "17",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/8abbdc6f-6a80-4a2b-a12e-64c29b5cc331_MQP_Paper%2017_Syl%2022_Dec2026_Set%202.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "17",
+      "role": "Question & answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/1ecfdc56-3cec-4d1e-981a-85ddc1ad76aa_Q&A_MQP_Paper%2017_Syl%2022_Dec2026_Set%202.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "18",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/220fb407-1573-44b0-b12c-faa70bdf48b5_MQP_Paper%2018_Syl%2022_Dec2026_Set%201.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "18",
+      "role": "Question & answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/Q&A_MQP_Paper%2018_Syl%2022_Dec2026_Set%201_Uploading_20261114153520.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "18",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/b4237354-612d-4c6b-b528-fd495d969415_MQP_Paper%2018_Syl%2022_Dec2026_Set%202.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "18",
+      "role": "Question & answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/81cbf3fd-0852-440a-bd0d-bd8ecaa5e88a_Q&A_MQP_Paper%2018_Syl%2022_Dec2026_Set%202.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "19",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/67b772e7-b3d9-4c8c-b2e8-4412e02d76cc_MQP_Paper%2019_Syl%2022_Dec2026_Set%201.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "19",
+      "role": "Question & answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/Q&A_MQP_Paper%2019_Syl%2022_Dec2026_Set%201_Uploading_20261114160315.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "19",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/c02f5b1a-ec54-4551-aa54-b22f4ce6e16e_MQP_Paper%2019_Syl%2022_June%202025_Set%202%20(Revised).pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "19",
+      "role": "Question & answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/e8b7ea71-fec3-4415-bc34-4b08b53b9f7c_Q&A%20MQP_Paper%2019_Syllabus%2022_Dec2026_Set2.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "20A",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/989b997a-4685-4abc-a822-7ac3d06fe4a3_Q_MQP_Paper%2020A_Syl22_Dec2026_Set1_Uploading.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "20A",
+      "role": "Question & answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/Q&A_MQP_Paper%2020A_Syllabus%2022_Dec2026_Set1_Uploading_20261114155408.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "20A",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/311e9736-095e-471e-9a32-c8c363ff4544_MQP_Paper%2020A_Syl%2022_Dec2025_Set%202.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "20A",
+      "role": "Question & answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/df0590e8-e31e-482b-8d97-d23ea1c04e23_MQP%20Q&A_Paper%2020A_Syl%2022_Dec2025_Set%202%20-%20Copy.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "20B",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/a2f32caf-070f-4360-bb15-3b86384de3ec_MQP_Paper%2020B_Syl%2022_Dec%202026_Set%201.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "20B",
+      "role": "Question & answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/Q&A_MQP_Paper%2020B_Syl%2022_Dec%202026_Set%201_20261114165445.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "20B",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/396a7bb2-9c2b-418a-a5cc-f28bfd559da5_MQP%20_Paper%2020B_Syl%2022_Dec2025_Set%202.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "20B",
+      "role": "Question & answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/79c055c0-f250-48ae-8898-2854e2ff5277_MQP%20Q&A_Paper%2020B_Syl%2022_Dec2025_Set%202.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "20C",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/23068741-840a-47d6-896e-da9882e3d37b_MQP_Paper%2020C_Syl%2022_Dec2026_Set%201.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "20C",
+      "role": "Question & answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/Q&A_MQP_Paper%2020C_Syl%2022_Dec2026_Set%201_Uploading_20261114160159.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "20C",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/771f9f43-293d-422f-b25e-dfca376a28ce_MQP_Paper%2020C_Syl%2022_Dec2026_Set%202_.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 5,
+      "term": "December 2026",
+      "type": "MQP",
+      "paper": "20C",
+      "role": "Question & answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/December_2026/Final/08c920e0-81b4-49fc-b171-e60ed799752d_Q&A_MQP_Paper%2020C_Syl%2022_Dec2026_Set%202.pdf",
+      "src": "mf"
+    },
+    {
+      "level": 3,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "1",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/foundation/MQP_Question_Paper_1_Foundation_June2026_Syllabus2022.pdf",
+      "src": "mjun"
+    },
+    {
+      "level": 3,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "1",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/foundation/MQP_Answer_Paper_1_Foundation_June2026_Syllabus2022.pdf",
+      "src": "mjun"
+    },
+    {
+      "level": 3,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "1",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Foundation/5de20164-e507-432e-affc-9fe8f33defeb_MQP_Paper_1_Questions_June_2026_Syllabus_2022_Set_2.pdf",
+      "src": "mjun"
+    },
+    {
+      "level": 3,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "1",
+      "role": "Answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Foundation/5468392e-869f-438e-a63f-95cddb0dde5a_MQP_Paper_1_Answer_June_2026_Syllabus_2022_set_2.pdf",
+      "src": "mjun"
+    },
+    {
+      "level": 3,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "2",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/foundation/MQP_Paper2_June26_Syllabus_2022.pdf",
+      "src": "mjun"
+    },
+    {
+      "level": 3,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "2",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/foundation/MQP_Answer_Paper2_June2026_Syllabus_2022.pdf",
+      "src": "mjun"
+    },
+    {
+      "level": 3,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "2",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Foundation/e45825af-0cd1-4531-9d9f-585f031dba99_MQP_Paper_2_Questions_June_2026_Syllabus_2022_Set_2.pdf",
+      "src": "mjun"
+    },
+    {
+      "level": 3,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "2",
+      "role": "Answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Foundation/9498440e-1f31-47ce-a03a-4a88bb0423b3_MQP_Paper_2_Answers_June_2026_Syllabus_2022_Set_2.pdf",
+      "src": "mjun"
+    },
+    {
+      "level": 3,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "3",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/foundation/MQP_Question_Paper_3_Foundation_June2026_Syllabus2022.pdf",
+      "src": "mjun"
+    },
+    {
+      "level": 3,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "3",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/foundation/MQP_Answers_Paper_3_Foundation_June2026_Syllabus2022.pdf",
+      "src": "mjun"
+    },
+    {
+      "level": 3,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "3",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Foundation/ff43ddd1-df15-49c0-993e-b8ef3e7c007b_MQP_Paper_3_Questions_June_2026_Syllabus_2022_Set_2.pdf",
+      "src": "mjun"
+    },
+    {
+      "level": 3,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "3",
+      "role": "Answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Foundation/88fddc98-0c01-4b9a-8feb-87530e0e8800_MQP_Paper_3_Answers_June2026_Syllabus_2022_Set_2.pdf",
+      "src": "mjun"
+    },
+    {
+      "level": 3,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "4",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/foundation/MQP_Paper_4_June2026_Syllabus_2022.pdf",
+      "src": "mjun"
+    },
+    {
+      "level": 3,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "4",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/foundation/MQP_Answer_Paper_4_June2026_Syllabus_2022.pdf",
+      "src": "mjun"
+    },
+    {
+      "level": 3,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "4",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Foundation/4cf12dc1-e5c5-403c-8540-32332dbd7ab5_MQP_Paper_4_June_26_Syllabus_2022_set2.pdf",
+      "src": "mjun"
+    },
+    {
+      "level": 3,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "4",
+      "role": "Answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Foundation/31c90688-7788-4218-aa42-fd1eabceee2b_MQP_Paper_Answer_4_June_26_Syllabus_2022_set2.pdf",
+      "src": "mjun"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "5",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/intermediate/MQP_Paper_5_Syllabus_22_June2026_Set_1.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "5",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/intermediate/MQP_Paper_5_Answer_Syllabus2022_June2026_Set_1.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "5",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Intermediate/c70ee7ed-9e0a-4830-a063-fbf259244090_MQP_Paper5_Questions_Syllabus_2022_June_2026Set_2.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "5",
+      "role": "Answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Intermediate/9c6ca7ab-f426-4a29-ad8d-51833df8ede4_MQP_Paper5_Answers_Syllabus_2022_June_2026_Set_2.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "6",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/intermediate/MQP_Paper_6_Questions_Syllabus2022_June2026_Set_1.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "6",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/intermediate/MQP_Paper_6_Answers_Syllabus2022_June2026_Set_1.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "6",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Intermediate/851a02e3-2972-43de-9671-59bd44d3d6e6_MQP_Paper%206_Syllabus%2022_June2026_Set%202%20(1).pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "6",
+      "role": "Answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Intermediate/f8350696-9d73-4ffb-a1f1-c8b2b023292f_SA_Paper%206_Syllabus%2022_June2026_Set%202.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "7",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/intermediate/MQP_Paper_7_Syllabus_22_June2026_Set_1.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "7",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/intermediate/MQP_Paper_7_Answers_Syllabus2022_June2026_Set_1.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "7",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Intermediate/36485206-7c78-42f3-b49d-57f2af2a4e6b_MQP_Paper_7_Questions_Syllabus_2022_June2026_Set2.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "7",
+      "role": "Answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Intermediate/4f7e3008-9a34-41bd-ae37-5b3898b25337_MQP_Paper_7_Answers_Syllabus_2022_June2026_Set2.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "8",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/intermediate/MQP_Paper_8_Questions_Syllabus2022_June2026_Set_1.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "8",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/intermediate/MQP_Paper_8_Answers_Syllabus2022_June2026_Set_1.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "8",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Intermediate/8827fe6c-fa8f-4295-bede-be6052488703_MQP_Paper_8_Questions_Syllabus_2022_June2026_Set_2.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "8",
+      "role": "Answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Intermediate/894f0fbc-64ce-410a-ab9b-906254e776da_MQP_Paper_8_Answera_Syllabus_2022_June2026_Set_2.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "9",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/intermediate/MQP_Paper9_Syllabus_22_June2026_Set_1.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "9",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/intermediate/MQP_Answer_Paper9_Syllabus22_June2026_Set1.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "9",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Intermediate/06d56afa-a022-4d30-9371-df835e0a8247_MQP_Paper9_Questions_June_2026_Syllabus_2022_set_2.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "9",
+      "role": "Answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Intermediate/fc53924c-a30b-4408-b8a3-37315b79ebcd_MQP_Paper_9_Answers_June_2026_Syllabus_2022_Set_2.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "10",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/intermediate/MQP_Paper%2010_Syllabus%2022_June2026_Set%201.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "10",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/intermediate/MQP_Answer_Paper_10_Intermediate_Syllabus2022_June2026_Set_1.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "10",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Intermediate/66bf732e-8235-4d95-a844-32146edfabe1_MQP_Paper10_Syllabus22_June2026Set_2.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "10",
+      "role": "Answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Intermediate/706a5460-ed04-42f8-9f29-edcd5e3a23b0_MQP_Paper_10_Answers_Syllabus_2022_June2026_Set2.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "11",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/intermediate/MQP_Paper%2011_Syllabus%2022_June2026_Set%201.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "11",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/intermediate/MQP_Answer_Paper_11_Syllabus2022_June2026_Set_1.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "11",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Intermediate/073306f5-47ae-482e-93f7-0a654ccad2be_MQP_Paper_11_Questions_Syllabus_2022_June202_Set2.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "11",
+      "role": "Answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Intermediate/c45c3d2c-b06c-4a68-b160-60776f05f79e_MQP_Paper_11_Answers_Syllabus_2022_June2026_Set2.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "12",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/intermediate/MQP_Paper12_Syllabus22_June2026_Set1.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "12",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/intermediate/MQP_Answer_Paper_12_Syllabus2022_June2026_Set_1.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "12",
+      "role": "Question",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Intermediate/f5508a6f-13d4-480a-bb17-09fc5c584089_MQP_Paper%2012_Syllabus%2022_June2026_Set%202.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 4,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "12",
+      "role": "Answer",
+      "series": "Set 2",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/Intermediate/eb88c26a-173d-4317-a05b-6decb306029a_SA_Paper%2012_Syllabus%2022_June2026_Set%202.pdf",
+      "src": "miJ"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "13",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/final/MQP_Paper_13_Syllabus_2022_June2026_Set_1.pdf",
+      "src": "mfJ"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "13",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/final/MQP_Answer_Paper_13_Syllabus2022_June2026_Set_1.pdf",
+      "src": "mfJ"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "14",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/final/MQP_Paper_14_Syl_22_June_2026_Set_1.pdf",
+      "src": "mfJ"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "14",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/final/MQP_Answers_Paper_14_Syllabus_2022_June2026_Set_1.pdf",
+      "src": "mfJ"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "15",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/final/MQP_Paper_15_Syl_22_June_2026_Set_1.pdf",
+      "src": "mfJ"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "15",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/final/MQP_Paper_15_Syl_22_June_2026_Set_1Answer.pdf",
+      "src": "mfJ"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "16",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/final/MQP_Paper_16_Syl22_June2026_Set1.pdf",
+      "src": "mfJ"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "16",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/final/MQP_Paper_16_Syl22_June2026_Set1Answer.pdf",
+      "src": "mfJ"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "17",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/final/MQP_Paper17_Syl22_June2026_Set1.pdf",
+      "src": "mfJ"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "17",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/final/MQP_Paper17_Syl22_June2026_Set1answer.pdf",
+      "src": "mfJ"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "18",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/final/MQP_Paper%2018_Syl%2022_June%202026_Set%201.pdf",
+      "src": "mfJ"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "18",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/final/MQP_Paper_18_Answers_Syl2022_June_2026_Set_1.pdf",
+      "src": "mfJ"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "19",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/final/MQP_Paper19_Syl22_June_2026_Set_1.pdf",
+      "src": "mfJ"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "19",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/final/MQP_Paper_19_Syl_22_June_2026_Set_1Answer.pdf",
+      "src": "mfJ"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "20A",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/final/MQP_Paper_20A_Syllabus2022_June2026_Set1.pdf",
+      "src": "mfJ"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "20A",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/final/MQP_Answer_Paper20A_Syllabus2022_June2026_Set_1.pdf",
+      "src": "mfJ"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "20B",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/final/MQP_Paper_20B_Questions_Syllabus2022_June2026_Set_1.pdf",
+      "src": "mfJ"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "20B",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/final/MQP_Paper_20B_Answers_Syl2022_June2026_Set_1.pdf",
+      "src": "mfJ"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "20C",
+      "role": "Question",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/final/MQP_Paper%2020C_Syllabus%2022_June2026_Set%201.pdf",
+      "src": "mfJ"
+    },
+    {
+      "level": 5,
+      "term": "June 2026",
+      "type": "MQP",
+      "paper": "20C",
+      "role": "Answer",
+      "series": "Set 1",
+      "url": "https://cdn.icmai.in/upload/students/MQP/June_2026/final/MQP_Paper_20C_Answer_Syllabus2022_June2026_Set_1.pdf",
+      "src": "mfJ"
+    }
+  ]
+}
