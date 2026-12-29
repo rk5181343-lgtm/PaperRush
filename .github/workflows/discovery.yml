@@ -1,0 +1,26 @@
+name: PaperRush metadata checks
+on:
+  schedule:
+    - cron: "37 2 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: metadata-daily
+  cancel-in-progress: false
+jobs:
+  check:
+    if: github.repository == 'rk5181343-lgtm/PaperRush' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest -v test_checker
+      - name: Check approved ICAI index
+        if: vars.PAPERRUSH_ICAI_METADATA == 'permitted'
+        run: python3 checker.py --authorized ICAI --summary-only
+      - name: Check approved ICMAI index
+        if: vars.PAPERRUSH_ICMAI_METADATA == 'permitted'
+        run: python3 checker.py --authorized ICMAI --summary-only
