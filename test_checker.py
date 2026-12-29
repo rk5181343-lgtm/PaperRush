@@ -73,5 +73,23 @@ class SyntheticReview(unittest.TestCase):
         self.assertEqual(len(pairs),4)
         self.assertEqual(aggregates,[bundle])
 
+class OfficialLinks(unittest.TestCase):
+    def test_all_intermediate_destinations(self):
+        import json
+        from archive_cases import CASES, destination
+        from pathlib import Path
+        src=Path('app.js').read_text()
+        table=json.JSONDecoder().raw_decode(src.split('const icaiArchive = ')[1])[0]
+        self.assertEqual(list(table),list(CASES))
+        self.assertEqual(len(table),8)
+        links=set()
+        for date,subjects in table.items():
+            self.assertEqual(len(subjects),6)
+            for number in range(1,7):
+                url=subjects[str(number)]
+                self.assertEqual(url,destination(date,number))
+                links.add(url)
+        self.assertEqual(len(links),48)
+
 if __name__=='__main__':
     unittest.main()

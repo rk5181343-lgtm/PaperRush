@@ -4,7 +4,7 @@
     name="viewport"
     content="width=device-width,initial-scale=1"
   />
-  <title>PaperRush • Sample library</title>
+  <title>PaperRush • Exam library</title>
   <link rel="stylesheet" href="style.css" />
   <header>
     <nav>
@@ -21,13 +21,13 @@
             d="M18 8Q10 2 2 5V26Q10 23 18 29Q26 23 34 26V5Q26 2 18 8V29"
           /></svg
         >Paper<span>Rush</span></strong
-      ><small>Sample only</small>
+      ><small>CA + CMA</small>
     </nav>
   </header>
   <main>
     <h1>Every paper. <span>One tap.</span></h1>
     <button id="openLocal">Open my PDF ↑</button>
-    <p>Explore original CA and CMA samples. No official exam papers.</p>
+    <p>CA Intermediate past papers open on ICAI. Practice samples stay here.</p>
     <section>
       <div id="courses"></div>
       <div class="grid">
@@ -43,14 +43,31 @@
       </div>
     </section>
     <p id="warning" role="status"></p>
+    <section id="official" hidden aria-label="Official ICAI papers">
+      <b id="originalTitle"></b>
+      <p id="originalStatus"></p>
+      <a id="original" target="_blank" rel="noopener noreferrer"
+        >Official ICAI PDF • opens original ↗</a
+      >
+      <a
+        id="source"
+        target="_blank"
+        rel="noopener noreferrer"
+        href="https://www.icai.org/post/question-papers-intermediate-course"
+        >ICAI paper index ↗</a
+      >
+      <div>
+        Each link opens outside PaperRush. Official answer unavailable here.
+      </div>
+    </section>
     <div class="split">
       <div>
-        <h2>Attempt Shelf</h2>
+        <h2>Attempt Shelf · Practice samples</h2>
         <p id="summary"></p>
         <div id="hint"></div>
         <div id="list"></div>
       </div>
-      <section id="reader" tabindex="-1" aria-label="PDF reader">
+      <section id="reader" tabindex="-1" aria-label="Sample PDF reader">
         <div class="bar">
           <b id="title"></b><a id="download">Download PDF ↓</a>
         </div>

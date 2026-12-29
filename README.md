@@ -3,7 +3,7 @@
 Every paper. One tap.
 
 
-Sample library with a private device reader. Build with Node 24 using `npm ci --omit=optional --ignore-scripts && npm run build`. Serve only the generated dist folder with `python -m http.server 8000 -d dist`. The deployment installs pinned Mozilla PDF.js from npm. Its worker, font, CMap and WASM assets are self-hosted.
+CA Intermediate links and independent practice samples with a private device reader. Build with Node 24 using `npm ci --omit=optional --ignore-scripts && npm run build`. Serve only the generated dist folder with `python -m http.server 8000 -d dist`. The deployment installs pinned Mozilla PDF.js from npm. Its worker, font, CMap and WASM assets are self-hosted.
 
 ## Catalogue snapshot · 29 December 2026
 
@@ -11,7 +11,7 @@ Sample library with a private device reader. Build with Node 24 using `npm ci --
 
 Selected recent and announced terms use [ICAI announcements](https://www.icai.org/category/examination-students/1), [January 2027](https://www.icai.org/post/24478), [May 2027](https://resource.cdn.icai.org/95537exam-may27announ.pdf), [ICMAI December 2026](https://cdn.icmai.in/upload/about/JournalTopic/24_20261116084109.pdf) and [earlier CMA terms](https://www.icmai.in/ClntStudents/ClntQuestionPaperList?menuId=9). The labels are fixed as of this snapshot. Recheck dates and update the latest held index with each schedule update. Term selection is independent of document availability.
 
-Four original exercise templates demonstrate eight subject selections. PYQ is an example of the format only, including for upcoming terms. Other subjects have an empty shelf. Preferences and review decisions use localStorage. Approve, reject or reset the third answer for a selection in Admin demo. Authentication, shared data and official checks are disconnected. The sample preview interprets a fixed set of text operators. Open my PDF renders a user-selected authorized file with PDF.js in the browser. Files are not uploaded or persisted. Use unlocked files up to 25 MB. The local canvas reader supports paging and zoom, without embedded links, interactive forms or a selectable text layer.
+Four original exercise templates demonstrate eight subject selections. Practice exercises are never labeled PYQs. The 48 external links were matched to the [ICAI Intermediate index](https://www.icai.org/post/question-papers-intermediate-course) by subject number and attempt. Only a student clicking the ordinary link navigates to ICAI. No student PDF is fetched, cached or served by PaperRush. The index is a fallback if ICAI changes a destination. No official answers are linked. Preferences and review decisions use localStorage. Approve, reject or reset the third answer for a selection in Admin demo. Authentication, shared data and official checks are disconnected. The sample preview interprets a fixed set of text operators. Open my PDF renders a user-selected authorized file with PDF.js in the browser. Files are not uploaded or persisted. Use unlocked files up to 25 MB. The local canvas reader supports paging and zoom, without embedded links, interactive forms or a selectable text layer.
 
 ## Verification
 
@@ -29,4 +29,4 @@ The Actions job runs offline fixture tests on main pushes and daily at 02:37 UTC
 
 ## Before official publication
 
-Obtain documented rights from each rights holder for each applicable paper, answer, revision and supplement. Record permitted copying, storage, hosting, in-app display, redistribution, downloads, attribution, territory, term and revocation requirements separately. Public availability alone is insufficient. For remote rendering require authorized direct access, browser CORS support and suitable integrity and type checks. Never bypass controls. Add a withdrawal process and verify expiry before deployment. Until these gates are met the public catalogue remains sample-only.
+Obtain documented rights from each rights holder for each applicable paper, answer, revision and supplement. Record permitted copying, storage, hosting, in-app display, redistribution, downloads, attribution, territory, term and revocation requirements separately. Public availability alone is insufficient. For remote rendering require authorized direct access, browser CORS support and suitable integrity and type checks. Never bypass controls. Add a withdrawal process and verify expiry before deployment. Until these gates are met official content is external only.

@@ -27,7 +27,7 @@ const options = {
         "Paper 6 · Integrated Business Solutions (Multidisciplinary Case Study with Strategic Management)",
       ],
     ],
-    types: ["PYQ", "RTP", "MTP"],
+    types: ["Drill", "RTP", "MTP"],
   },
   CMA: {
     subjects: [
@@ -60,10 +60,79 @@ const options = {
         "Paper 20C · Entrepreneurship and Start Up",
       ],
     ],
-    types: ["PYQ", "MQP", "Practice"],
+    types: ["Drill", "MQP", "Practice"],
   },
 };
+// Reviewed hrefs from https://www.icai.org/post/question-papers-intermediate-course
+// prettier-ignore
+const icaiArchive = {
+  "September 2026": {
+    "1": "https://resource.cdn.icai.org/94131bos-aps4903-int-sep2026-p1.pdf",
+    "2": "https://resource.cdn.icai.org/94157bos-aps4903-int-sep2026-p2.pdf",
+    "3": "https://resource.cdn.icai.org/94185bos-aps4903-int-sep2026-p3.pdf",
+    "4": "https://resource.cdn.icai.org/94186bos-aps4903-int-sep2026-p4.pdf",
+    "5": "https://resource.cdn.icai.org/94207bos-aps4903-int-sep2026-p5.pdf",
+    "6": "https://resource.cdn.icai.org/94309bos-aps4903-int-sep2026-p6.pdf"
+  },
+  "May 2026": {
+    "1": "https://resource.cdn.icai.org/92099bos-aps4903-int-may2026-p1.pdf",
+    "2": "https://resource.cdn.icai.org/92143bos-aps4903-int-may2026-p2.pdf",
+    "3": "https://resource.cdn.icai.org/92144bos-aps4903-int-may2026-p3.pdf",
+    "4": "https://resource.cdn.icai.org/92190bos-aps4903-int-may2026-p4.pdf",
+    "5": "https://resource.cdn.icai.org/92223bos-aps4903-int-may2026-p5.pdf",
+    "6": "https://resource.cdn.icai.org/92261bos-aps4903-int-may2026-p6.pdf"
+  },
+  "January 2026": {
+    "1": "https://resource.cdn.icai.org/90276bos-aps3856-int-jan2026-p1.pdf",
+    "2": "https://resource.cdn.icai.org/90277bos-aps3856-int-jan2026-p2.pdf",
+    "3": "https://resource.cdn.icai.org/90292bos-aps3856-int-jan2026-p3.pdf",
+    "4": "https://resource.cdn.icai.org/90301bos-aps3856-int-jan2026-p4.pdf",
+    "5": "https://resource.cdn.icai.org/90667bos-aps3856-int-jan2026-p5.pdf",
+    "6": "https://resource.cdn.icai.org/90369bos-aps3856-int-jan2026-p6.pdf"
+  },
+  "September 2025": {
+    "1": "https://resource.cdn.icai.org/88187bos-aps2271-int-p1-sep2025.pdf",
+    "2": "https://resource.cdn.icai.org/88188bos-aps2271-int-p2-sep2025.pdf",
+    "3": "https://resource.cdn.icai.org/88227bos-aps2271-int-p3-sep2025.pdf",
+    "4": "https://resource.cdn.icai.org/88318bos-aps2271-int-p4-sep2025.pdf",
+    "5": "https://resource.cdn.icai.org/88273bos-aps2271-int-p5-sep2025.pdf",
+    "6": "https://resource.cdn.icai.org/88294bos160925.pdf"
+  },
+  "May 2025": {
+    "1": "https://resource.cdn.icai.org/85767bos-aps471-int-p1.pdf",
+    "2": "https://resource.cdn.icai.org/85778bos-aps471-int-p2.pdf",
+    "3": "https://resource.cdn.icai.org/85835bos-aps471-int-p3.pdf",
+    "4": "https://resource.cdn.icai.org/86049bos-aps471-int-p4.pdf",
+    "5": "https://resource.cdn.icai.org/86050bos-aps471-int-p5.pdf",
+    "6": "https://resource.cdn.icai.org/86051bos-aps471-int-p6.pdf"
+  },
+  "January 2025": {
+    "1": "https://resource.cdn.icai.org/84035bos67735.pdf",
+    "2": "https://resource.cdn.icai.org/84075bos67789.pdf",
+    "3": "https://resource.cdn.icai.org/84221bos67894-p3.pdf",
+    "4": "https://resource.cdn.icai.org/84222bos67894-p4.pdf",
+    "5": "https://resource.cdn.icai.org/84223bos67894-p5.pdf",
+    "6": "https://resource.cdn.icai.org/84224bos67894-p6.pdf"
+  },
+  "September 2024": {
+    "1": "https://resource.cdn.icai.org/82175bos66213.pdf",
+    "2": "https://resource.cdn.icai.org/82193bos66232.pdf",
+    "3": "https://resource.cdn.icai.org/82205bos66245.pdf",
+    "4": "https://resource.cdn.icai.org/82219bos66270.pdf",
+    "5": "https://resource.cdn.icai.org/82232bos66294.pdf",
+    "6": "https://resource.cdn.icai.org/82246bos66313.pdf"
+  },
+  "May 2024": {
+    "1": "https://resource.cdn.icai.org/80139bos64251.pdf",
+    "2": "https://resource.cdn.icai.org/80143bos64255.pdf",
+    "3": "https://resource.cdn.icai.org/80214bos64362.pdf",
+    "4": "https://resource.cdn.icai.org/80257bos64413.pdf",
+    "5": "https://resource.cdn.icai.org/80289bos64445.pdf",
+    "6": "https://resource.cdn.icai.org/80550bos64734.pdf"
+  }
+};
 const terms = {
+  intermediate: ["May 2027", "January 2027", ...Object.keys(icaiArchive)],
   CA: [
     "May 2027",
     "January 2027",
@@ -82,7 +151,7 @@ const demos = {
 };
 let exercise;
 const names = {
-  PYQ: "Past paper format",
+  Drill: "Practice exercise",
   RTP: "Revision test",
   MTP: "Mock test",
   MQP: "Model questions",
@@ -116,11 +185,27 @@ function populate(id, values, pref) {
   field.replaceChildren(...values.map((v) => new Option(v, v)));
   field.selectedIndex = Math.max(0, values.indexOf(read(pref)));
 }
+function attemptKey() {
+  return (
+    course +
+    "date" +
+    (course === "CA" && $("level").value !== "Foundation"
+      ? $("level").value
+      : "")
+  );
+}
 function subjects() {
   const final = course === "CA" && $("level").value === "Final";
-  const available = terms[final ? "final" : course];
+  const available =
+    terms[
+      final
+        ? "final"
+        : course === "CA" && $("level").value === "Intermediate"
+          ? "intermediate"
+          : course
+    ];
   const prior = $("attempt").value;
-  const pref = course + "date" + (final ? "Final" : "");
+  const pref = attemptKey();
   populate("attempt", available, pref);
   if (!read(pref) && available.includes(prior)) $("attempt").value = prior;
   const latest = course === "CMA" ? 0 : final ? 1 : 2;
@@ -165,12 +250,7 @@ $("level").onchange = () => {
   subjects();
 };
 $("attempt").onchange = () => {
-  save(
-    course +
-      "date" +
-      (course === "CA" && $("level").value === "Final" ? "Final" : ""),
-    $("attempt").value,
-  );
+  save(attemptKey(), $("attempt").value);
   shelf();
 };
 $("subject").onchange = () => {
@@ -191,6 +271,16 @@ function shelf() {
       ? "Earlier attempt. Check the current syllabus before using older material."
       : "";
   const number = tags[2].split(" ")[1];
+  const eligible = course === "CA" && tags[1] === "Intermediate";
+  const href = eligible && icaiArchive[tags[3]]?.[number];
+  $("official").hidden = !eligible;
+  $("original").hidden = !href;
+  $("original").removeAttribute("href");
+  if (href) $("original").href = href;
+  $("originalTitle").textContent = tags[2] + " · " + tags[3];
+  $("originalStatus").textContent = href
+    ? "Previous year question paper (PYQ)"
+    : "Upcoming attempt · No question paper yet.";
   exercise = demos[course + " " + tags[1]]?.[number];
   $("reader").hidden = $("admin").hidden = !exercise;
   $("hint").textContent =
@@ -204,7 +294,7 @@ function shelf() {
     $("download").removeAttribute("href");
     $("paper").replaceChildren();
     $("list").innerHTML =
-      '<section><b>No sample for this subject yet</b><p>No official papers, answers or supplements are hosted here.</p><button id="trySample">Try ' +
+      '<section><b>No sample for this subject yet</b><p>No practice set is available for this selection.</p><button id="trySample">Try ' +
       course +
       " Foundation · Paper " +
       (course === "CA" ? 1 : 2) +
@@ -257,7 +347,7 @@ function shelf() {
   );
   $("list").insertAdjacentHTML(
     "beforeend",
-    "<p>Supplement unavailable · Official coverage unverified</p>",
+    "<p>Independent samples · Supplement unavailable</p>",
   );
   openRecord(0);
 }
@@ -337,11 +427,7 @@ function pdf() {
         current.tags.slice(0, 2).join("  /  ") + "  /  " + current.tags[3],
       ],
       [14, 116, current.tags[2].split(" · ")[0]],
-      [
-        12,
-        137,
-        current.tags[2].split(" · ")[1],
-      ],
+      [12, 137, current.tags[2].split(" · ")[1]],
       [
         15,
         172,

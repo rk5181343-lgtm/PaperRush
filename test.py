@@ -1,3 +1,4 @@
+from archive_cases import CASES, destination
 """Run with python test.py [URL]. CHROME may specify a local browser executable."""
 import os
 from pathlib import Path
@@ -120,8 +121,8 @@ def check(p):
     p.on('pageerror',lambda error: errors.append(str(error)))
     p.on('console',lambda msg: errors.append(msg.text) if msg.type=='error' else None)
     p.goto(url)
-    assert p.get_by_text('Sample only').is_visible()
-    assert 'No official exam papers' in p.inner_text('main')
+    assert p.is_visible('#original')
+    assert 'opens outside PaperRush' in p.inner_text('#official')
     assert "Latest held" in p.inner_text("#attempt option:checked")
     check_reader(p)
     check_device(p)
@@ -132,20 +133,44 @@ def check(p):
         assert p.locator('#subject option').all_text_contents()==subjects
         schedule=0 if i<2 else 1 if i==2 else 2
         latest=[2,1,0][schedule]
-        assert p.locator('#attempt option').count()==len(dates[schedule])
-        for n,date in enumerate(dates[schedule]):
+        terms=dates[schedule] if i!=1 else ['May 2027','January 2027',*CASES]
+        assert p.locator('#attempt option').count()==len(terms)
+        assert p.is_visible('#official')==(i==1)
+        for n,date in enumerate(terms):
             p.select_option('#attempt',index=n)
             assert p.input_value('#attempt')==date
             status='Upcoming' if n<latest else 'Latest held' if n==latest else 'Earlier'
             assert status in p.inner_text('#attempt option:checked')
             assert bool(p.inner_text('#warning'))==(n>latest)
+            if i==1:
+                for paper in range(1,7):
+                    p.select_option('#subject',index=paper-1)
+                    assert subjects[paper-1] in p.inner_text('#originalTitle')
+                    assert date in p.inner_text('#originalTitle')
+                    assert 'PYQ' not in p.inner_text('#list')
+                    assert 'Official answer unavailable' in p.inner_text('#official')
+                    assert p.get_attribute('#source','href')=='https://www.icai.org/post/question-papers-intermediate-course'
+                    if n<2:
+                        assert not p.get_attribute('#original','href')
+                        assert 'Upcoming' in p.inner_text('#originalStatus')
+                    else:
+                        assert p.is_visible('#original')
+                        assert p.get_attribute('#original','href')==destination(date,paper)
+                        assert p.get_attribute('#original','target')=='_blank'
+                        assert 'noopener' in p.get_attribute('#original','rel')
+                        assert not p.locator('iframe,embed,object').count()
+            else:
+                assert not p.get_attribute('#original','href')
+        if i==1:
+            p.reload()
+            assert p.get_attribute('#original','href')==destination('May 2024',6)
         for j,label in enumerate(subjects):
             p.select_option('#subject',index=j)
             assert label in p.inner_text('#summary')
             assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
             if j in available[i]:
                 assert p.is_visible('#reader')
-                assert p.locator('article i').all_text_contents()==(['PYQ','RTP','MTP'] if i<3 else ['PYQ','MQP','SET'])
+                assert p.locator('article i').all_text_contents()==(['Drill','RTP','MTP'] if i<3 else ['Drill','MQP','SET'])
                 assert 'ORIGINAL SAMPLE' in p.inner_text('#paper')
                 assert 'Answer missing' in p.inner_text('#list')
             else:

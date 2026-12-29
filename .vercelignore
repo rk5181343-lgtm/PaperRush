@@ -9,3 +9,4 @@ __pycache__/
 checker.py
 test_checker.py
 .github/
+archive_cases.py
