@@ -301,6 +301,7 @@ function card(type, selected, number) {
   return box;
 }
 function render() {
+  resetPriority();
   const i = index(),
     num = subject.value.split(" ")[1];
   $("summary").textContent = subject.value;

@@ -1,6 +1,13 @@
 import { copyFileSync, mkdirSync, cpSync } from "node:fs";
 mkdirSync("dist", { recursive: true });
-for (const name of ["index.html", "app.js", "style.css", "local.js"])
+for (const name of [
+  "index.html",
+  "app.js",
+  "style.css",
+  "local.js",
+  "priority.js",
+  "priorities.json",
+])
   copyFileSync(name, "dist/" + name);
 const root = "node_modules/pdfjs-dist/";
 for (const name of ["pdf.min.mjs", "pdf.worker.min.mjs"])

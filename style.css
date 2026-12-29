@@ -312,3 +312,90 @@ footer {
     font-size: 16px;
   }
 }
+.selection {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+#priorityOpen,
+#priorityClose {
+  background: #def7f2;
+  color: #005851;
+  font-weight: 700;
+  border: 1px solid #8bd2c6;
+}
+#priorityOpen:hover,
+#priorityClose:hover {
+  background: #bdeee5;
+}
+body:has(#priorityDialog[open]) {
+  overflow: hidden;
+}
+#priorityDialog {
+  width: min(550px, 100%);
+  height: 100dvh;
+  max-width: 100%;
+  max-height: 100%;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  margin: 0 0 0 auto;
+  color: #102c47;
+  overscroll-behavior: contain;
+}
+#priorityDialog::backdrop {
+  background: #08253b80;
+}
+#priorityDialog .bar {
+  position: sticky;
+  top: 0;
+  padding: 12px 18px;
+  background: white;
+  border-bottom: 1px solid #dae6ed;
+}
+#priorityBody {
+  font-size: 14px;
+  padding: 18px;
+  overflow-wrap: anywhere;
+}
+#priorityBody h2 {
+  font-size: 22px;
+  margin: 6px 0 12px;
+}
+#priorityBody p {
+  margin: 12px 0;
+}
+#priorityBody h4 {
+  background: #e0f6f1;
+  color: #005851;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 18px 0 0;
+}
+#priorityBody h3 {
+  margin-top: 26px;
+}
+#priorityBody summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 10px 0;
+}
+.prSource,
+.prChapter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px 14px;
+  flex-wrap: wrap;
+  padding: 12px 0;
+  border-bottom: 1px solid #dee7ed;
+  font-variant-numeric: tabular-nums;
+}
+.prChapter b {
+  width: 100%;
+}
+.prChapter div {
+  color: #526880;
+}

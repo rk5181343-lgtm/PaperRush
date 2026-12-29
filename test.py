@@ -82,6 +82,41 @@ def check_device(p):
     p.click('#dismiss')
     p.locator('#surface canvas').wait_for(state='detached')
 
+def check_priority(p):
+    import json
+    bundle=json.loads(Path('priorities.json').read_text())
+    body=p.locator('#priorityBody')
+    for g in bundle['levels']:
+        p.get_by_role('button',name=g['course'],exact=True).click()
+        p.select_option('#level',index=g['levelIndex'])
+        for j,s in enumerate(g['subjects']):
+            p.select_option('#subject',index=j)
+            assert p.input_value('#subject').split()[1]==s['subjectCode']
+            assert not body.is_visible() and not body.text_content()
+            p.click('#priorityOpen')
+            p.wait_for_selector('#priorityBody[data-status]',timeout=60000)
+            assert body.get_attribute('data-status')==s['status']
+            assert body.locator('h2').text_content()==p.input_value('#subject')
+            assert p.evaluate("priorityDialog.scrollWidth<=priorityDialog.clientWidth && priorityDialog.scrollTop===0 && document.activeElement.id==='priorityClose'")
+            assert body.locator('.prSource a:first-child').evaluate_all('els=>els.map(a=>a.getAttribute("href"))')==[t['url'] for t in s['sources']]
+            rows=body.locator('.prChapter').all_text_contents()
+            chapters=[c for section in s['sections'] for c in sorted(section['chapters'],key=lambda c:(-c['mean'],-c['appearance']))]
+            assert len(rows)==len(chapters)
+            for row,c in zip(rows,chapters):
+                assert row.startswith(c['name']) and str(c['appearance'])+'/3 papers' in row
+            if not rows:
+                assert s['reason'] in body.text_content() and not body.locator('h4').count()
+            if j==0:
+                p.keyboard.press('Escape')
+            elif j==1:
+                p.evaluate("()=>{priorityDialog.scrollTop=200;subject.selectedIndex=0;subject.dispatchEvent(new Event('change'))}")
+            else:
+                p.click('#priorityClose')
+            assert not body.is_visible() and not body.text_content()
+            if j!=1:
+                assert p.evaluate("document.activeElement.id==='priorityOpen'")
+    print('38 revision panels checked')
+
 def check(p):
     import json
     documents = [d for name in ('ca','cma') for d in json.loads(Path(name+'.json').read_text())['docs']]
@@ -159,6 +194,7 @@ def check(p):
             assert p.input_value('#subject')==subjects[0] and p.input_value('#attempt')=='December 2026'
             assert p.locator('.sets [aria-pressed=true]').inner_text()=='Set 2'
     assert seen=={d['url'] for d in documents},len(seen)
+    check_priority(p)
     assert not errors,errors
     print(len(seen),'unique links checked')
 

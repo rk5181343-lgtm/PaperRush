@@ -131,5 +131,53 @@ class OfficialLinks(unittest.TestCase):
         for pair in groups.values():
             self.assertIn(pair,[['Question','Answer'],['Question','Question & answer']])
 
+class RevisionPriority(unittest.TestCase):
+    def test_aggregate(self):
+        import json
+        from pathlib import Path
+        from urllib.parse import unquote, urlparse
+        bundle=json.loads(Path('priorities.json').read_text())
+        docs=[d for name in ('ca','cma') for d in json.loads(Path(name+'.json').read_text())['docs']]
+        available={(d['level'],d['paper'],d['term'],unquote(d['url'])) for d in docs if d['type']=='PYQ'}
+        counts={}
+        total=0
+        for group in bundle['levels']:
+            i=group['levelIndex']+(3 if group['course']=='CMA' else 0)
+            subjects=group['subjects']
+            counts[i]=(len(subjects),sum(s['status']=='verified' for s in subjects))
+            for j,s in enumerate(subjects):
+                self.assertEqual(j,s['subjectIndex'])
+                code=s['subjectCode']
+                for t in s['sources']:
+                    for key,url in t.items():
+                        if key.lower().endswith('url') and url:
+                            self.assertEqual(urlparse(url).scheme,'https')
+                            self.assertIn(urlparse(url).hostname,['resource.cdn.icai.org','www.icai.org','cdn.icmai.in','icmai.in','observers.icaiexam.icai.org'])
+                    if i==0 and code in ('3','4'):
+                        self.assertIn('mcq',t['url'])
+                        self.assertTrue(t['url'].endswith('p'+code+'.pdf'))
+                    else:
+                        self.assertIn((i,code,t['attempt'],unquote(t['url'])),available)
+                if s['status']=='pending':
+                    self.assertTrue(s['reason'] and not s['sections'])
+                    continue
+                self.assertEqual(len({t['attempt'] for t in s['sources']}),3)
+                self.assertEqual(len(s['sources']),3)
+                sums=[0,0,0]
+                for section in s['sections']:
+                    rows=section['chapters']
+                    total+=len(rows)
+                    third=(len(rows)+2)//3
+                    for k,c in enumerate(sorted(rows,key=lambda c:(-sum(c['marks']),-c['appearance']))):
+                        self.assertEqual(c['grade'],'ABC'[k//third],(i,code,c['name']))
+                        self.assertEqual(len(c['marks']),3)
+                        self.assertEqual(c['appearance'],sum(v>0 for v in c['marks']))
+                        self.assertAlmostEqual(c['mean'],sum(c['marks'])/3,delta=.0051)
+                        sums=[a+b for a,b in zip(sums,c['marks'])]
+                for value,t in zip(sums,s['sources']):
+                    self.assertAlmostEqual(value,t['printedMarks'],delta=.02)
+        self.assertEqual(counts,{0:(4,4),1:(6,6),2:(6,3),3:(4,0),4:(8,8),5:(10,6)})
+        self.assertEqual(total,348)
+
 if __name__=='__main__':
     unittest.main()

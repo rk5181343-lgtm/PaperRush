@@ -42,8 +42,17 @@
       </div>
     </section>
     <div class="selection">
-      <h2 id="summary"></h2>
-      <div id="scope"></div>
+      <div>
+        <h2 id="summary"></h2>
+        <div id="scope"></div>
+      </div>
+      <button
+        id="priorityOpen"
+        aria-haspopup="dialog"
+        aria-controls="priorityDialog"
+      >
+        Revision Priority
+      </button>
     </div>
     <p id="warning"></p>
     <div id="dashboard" aria-live="polite"></div>
@@ -85,6 +94,14 @@
     </footer>
   </main>
   <script src="catalog.js"></script>
+  <dialog id="priorityDialog" aria-labelledby="priorityTitle">
+    <div class="bar">
+      <b id="priorityTitle">Revision Priority</b
+      ><button id="priorityClose" autofocus>Close ×</button>
+    </div>
+    <div id="priorityBody" aria-live="polite"></div>
+  </dialog>
+  <script src="priority.js"></script>
   <script src="app.js"></script>
   <script src="local.js"></script>
 </html>
