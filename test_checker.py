@@ -1,6 +1,6 @@
 from datetime import date
 import unittest
-from checker import INDEX, scan, merge, download
+from checker import INDEX, scan, merge, download, review_groups
 
 class Discovery(unittest.TestCase):
     def test_both_sources(self):
@@ -15,6 +15,7 @@ class Discovery(unittest.TestCase):
                   <a href="/login">Suggested answers</a>
                   <a href="https://example.org/">Model papers</a>
                   <a href="/x?token=abc">Revision test papers</a>
+                  <a href="/notice">Mock Test Papers Schedule</a>
                   <a href="/other">News</a>"""
             found=scan(source,get,calls.append)
             self.assertEqual(len(found),1)
@@ -35,6 +36,42 @@ class Discovery(unittest.TestCase):
         old=merge({},found,date(2026,1,1))
         for day,data,state in [(2,None,'unverified'),(2,{},'missing'),(31,None,'stale'),(31,found,'pending')]:
             self.assertEqual(merge(old,data,date(2026,1,day))['sample']['state'],state)
+
+class SyntheticReview(unittest.TestCase):
+    base = dict(institute='ICMAI',syllabus='2022',level='Foundation',
+                attempt='2026-12',type='MQP',language='English',series='N/A',kind='document')
+
+    def test_eight_pairs(self):
+        documents = [dict(self.base,paper=p,set=s,role=r)
+                     for p in range(1,5) for s in (1,2) for r in ('question','answer')]
+        pairs, aggregates = review_groups(documents+documents)
+        self.assertEqual((len(pairs),len(aggregates)),(8,0))
+        self.assertEqual(sum(bool(r) for pair in pairs.values() for r in pair.values()),16)
+        for pair in pairs.values():
+            self.assertEqual(pair['question']['set'],pair['answer']['set'])
+        partial,_ = review_groups(documents[:-1])
+        missing=[pair['question'] for pair in partial.values() if pair['answer'] is None]
+        self.assertEqual(missing,[documents[-2]])
+
+    def test_no_cross_match(self):
+        question=dict(self.base,paper=1,set=1,role='question')
+        for field,value in dict(institute='ICAI',syllabus='older',level='Final',
+                                attempt='2026-06',paper=2,type='RTP',language='Hindi',
+                                series='II',set=2).items():
+            answer={**question,'role':'answer',field:value}
+            pairs,_=review_groups([question,answer])
+            self.assertEqual(len(pairs),2,field)
+        with self.assertRaises(ValueError):
+            review_groups([dict(question,set=None)])
+
+    def test_aggregate_and_notice(self):
+        base=dict(self.base,institute='ICAI',syllabus='New Scheme',type='RTP',
+                  attempt='2027-01',set='N/A',role='question')
+        bundle=dict(base,kind='aggregate',paper='all')
+        notice=dict(base,type='MTP',title='Mock Test Papers Schedule',paper=1)
+        pairs,aggregates=review_groups([dict(base,paper=p) for p in range(1,5)]+[bundle,notice])
+        self.assertEqual(len(pairs),4)
+        self.assertEqual(aggregates,[bundle])
 
 if __name__=='__main__':
     unittest.main()

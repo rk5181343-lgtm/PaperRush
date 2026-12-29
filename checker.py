@@ -22,6 +22,34 @@ HOSTS = {
 AGENT = 'PaperRushMetadata'
 MATCH = re.compile(r'\b(question papers?|model (?:test |question )?papers?|mock test papers?|suggested answers?|revision test papers?|supplementary|rtp|mtp|mqp)\b', re.I)
 
+NOTICE = re.compile(r'\b(schedule\w*|time\s*table|announcement|registration|notification)\b',re.I)
+PAIR_FIELDS = ('institute','syllabus','level','attempt','paper','type','language','series','set')
+
+def review_groups(records):
+    """Group manually tagged metadata for private review, never publication."""
+    pairs, aggregates = {}, []
+    for record in records:
+        if record.get('kind') == 'notice' or NOTICE.search(record.get('title','')):
+            continue
+        if record.get('kind') == 'aggregate':
+            aggregates.append(record)
+            continue
+        if record.get('kind') != 'document' or record.get('role') not in ('question','answer'):
+            raise ValueError('Unknown document role')
+        key = tuple(str(record.get(field) or '').strip().casefold() for field in PAIR_FIELDS)
+        if not all(key) or key[0].upper() not in INDEX:
+            raise ValueError('Incomplete tags')
+        if key[2]=='foundation' and key[4] not in ('1','2','3','4'):
+            raise ValueError('Invalid Foundation paper')
+        if key[0]=='icmai' and key[5]=='mqp' and key[-1]=='n/a':
+            raise ValueError('Missing MQP set')
+        pair = pairs.setdefault(key,{'question':None,'answer':None})
+        role = record['role']
+        if pair[role] is not None and pair[role]!=record:
+            raise ValueError('Conflicting document tags')
+        pair[role] = record
+    return pairs, aggregates
+
 class Links(HTMLParser):
     def __init__(self, source):
         super().__init__()
@@ -43,7 +71,7 @@ class Links(HTMLParser):
             return
         href, self.href = self.href, None
         title = ' '.join(' '.join(self.label).split())
-        if not MATCH.search(title) or len(title)>220 or len(href)>500:
+        if NOTICE.search(title) or not MATCH.search(title) or len(title)>220 or len(href)>500:
             return
         u = urlsplit(urljoin(INDEX[self.source],href))
         if u.scheme!='https' or u.netloc.lower() not in HOSTS[self.source]:
