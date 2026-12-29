@@ -1,0 +1,154 @@
+"""Run with python test.py [URL]. CHROME may specify a local browser executable."""
+import os
+from pathlib import Path
+import sys
+import fitz
+from playwright.sync_api import sync_playwright
+
+expected = [
+  [
+    "Paper 1 · Accounting",
+    "Paper 2 · Business Laws",
+    "Paper 3 · Quantitative Aptitude",
+    "Paper 4 · Business Economics"
+  ],
+  [
+    "Paper 1 · Advanced Accounting",
+    "Paper 2 · Corporate and Other Laws",
+    "Paper 3 · Taxation",
+    "Paper 4 · Cost and Management Accounting",
+    "Paper 5 · Auditing and Ethics",
+    "Paper 6 · Financial Management and Strategic Management"
+  ],
+  [
+    "Paper 1 · Financial Reporting",
+    "Paper 2 · Advanced Financial Management",
+    "Paper 3 · Advanced Auditing, Assurance and Professional Ethics",
+    "Paper 4 · Direct Tax Laws & International Taxation",
+    "Paper 5 · Indirect Tax Laws",
+    "Paper 6 · Integrated Business Solutions (Multidisciplinary Case Study with Strategic Management)"
+  ],
+  [
+    "Paper 1 · Fundamentals of Business Laws and Business Communication",
+    "Paper 2 · Fundamentals of Financial and Cost Accounting",
+    "Paper 3 · Fundamentals of Business Mathematics and Statistics",
+    "Paper 4 · Fundamentals of Business Economics and Management"
+  ],
+  [
+    "Paper 5 · Business Laws and Ethics",
+    "Paper 6 · Financial Accounting",
+    "Paper 7 · Direct and Indirect Taxation",
+    "Paper 8 · Cost Accounting",
+    "Paper 9 · Operations Management and Strategic Management",
+    "Paper 10 · Corporate Accounting and Auditing",
+    "Paper 11 · Financial Management and Business Data Analytics",
+    "Paper 12 · Management Accounting"
+  ],
+  [
+    "Paper 13 · Corporate and Economic Laws",
+    "Paper 14 · Strategic Financial Management",
+    "Paper 15 · Direct Tax Laws and International Taxation",
+    "Paper 16 · Strategic Cost Management",
+    "Paper 17 · Cost and Management Audit",
+    "Paper 18 · Corporate Financial Reporting",
+    "Paper 19 · Indirect Tax Laws and Practice",
+    "Paper 20A · Strategic Performance Management and Business Valuation",
+    "Paper 20B · Risk Management in Banking and Insurance",
+    "Paper 20C · Entrepreneurship and Start Up"
+  ]
+]
+assert list(map(len,expected)) == [4,6,6,4,8,10]
+available = [[0,2],[0,3],[],[1,2],[1,3],[]]
+dates = [
+    ['May 2027','January 2027','September 2026','May 2026','January 2026'],
+    ['May 2027','November 2026','May 2026','January 2026'],
+    ['December 2026','June 2026','December 2025','June 2025'],
+]
+url = sys.argv[1] if len(sys.argv)>1 else Path('index.html').resolve().as_uri()
+
+def check_reader(p):
+    assert 'ORIGINAL SAMPLE' in p.inner_text('#paper')
+    p.click('#next')
+    p.click('#plus')
+    p.click('#pair button:last-child')
+    assert 'Suggested answer 2' in p.inner_text('#paper')
+    assert p.inner_text('#scale')=='125%'
+    with p.expect_download() as d:
+        p.click('#download')
+    with fitz.open(stream=Path(d.value.path()).read_bytes(),filetype='pdf') as doc:
+        assert len(doc)==2 and 'Suggested answer 2' in doc[1].get_text()
+        assert all('ORIGINAL SAMPLE' in page.get_text() for page in doc)
+    p.click('#pair button:first-child')
+    assert 'Question 2' in p.inner_text('#paper')
+    p.click('#prev')
+    p.click('#minus')
+    assert p.inner_text('#scale')=='100%' and p.is_disabled('#prev')
+
+def check_review(p):
+    for action,state in [('yes','Approved'),('no','Rejected'),('reset','Pending review')]:
+        p.click('#admin')
+        p.click('#'+action)
+        assert p.inner_text('#decision')==state
+        p.click('#closeDialog')
+        p.locator('article button').last.click()
+        assert p.locator('#pair button').last.is_enabled()==(action=='yes')
+
+def check(p):
+    errors=[]
+    p.on('pageerror',lambda error: errors.append(str(error)))
+    p.on('console',lambda msg: errors.append(msg.text) if msg.type=='error' else None)
+    p.goto(url)
+    assert p.get_by_text('Sample only').is_visible()
+    assert 'No official exam papers' in p.inner_text('main')
+    assert "Latest held" in p.inner_text("#attempt option:checked")
+    check_reader(p)
+    for i,subjects in enumerate(expected):
+        course='CA' if i<3 else 'CMA'
+        p.get_by_role('button',name=course,exact=True).click()
+        p.select_option('#level',index=i%3)
+        assert p.locator('#subject option').all_text_contents()==subjects
+        schedule=0 if i<2 else 1 if i==2 else 2
+        latest=[2,1,0][schedule]
+        assert p.locator('#attempt option').count()==len(dates[schedule])
+        for n,date in enumerate(dates[schedule]):
+            p.select_option('#attempt',index=n)
+            assert p.input_value('#attempt')==date
+            status='Upcoming' if n<latest else 'Latest held' if n==latest else 'Earlier'
+            assert status in p.inner_text('#attempt option:checked')
+            assert bool(p.inner_text('#warning'))==(n>latest)
+        for j,label in enumerate(subjects):
+            p.select_option('#subject',index=j)
+            assert label in p.inner_text('#summary')
+            assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
+            if j in available[i]:
+                assert p.is_visible('#reader')
+                assert p.locator('article i').all_text_contents()==(['PYQ','RTP','MTP'] if i<3 else ['PYQ','MQP','SET'])
+                assert 'ORIGINAL SAMPLE' in p.inner_text('#paper')
+                assert 'Answer missing' in p.inner_text('#list')
+            else:
+                assert p.is_hidden('#reader') and p.is_hidden('#admin')
+                assert not p.get_attribute('#download','href')
+                assert 'No sample' in p.inner_text('#list')
+    p.reload()
+    assert expected[-1][-1] in p.inner_text('#summary')
+    assert 'June 2025' in p.inner_text('#summary')
+    p.click('#trySample')
+    assert "Earlier" in p.inner_text("#attempt option:checked")
+    check_reader(p)
+    check_review(p)
+    for _ in range(2):
+        p.click('#courses button:first-child')
+        assert expected[2][-1] in p.inner_text('#summary')
+        p.click('#courses button:last-child')
+        assert expected[3][1] in p.inner_text('#summary')
+    assert not errors,errors
+
+with sync_playwright() as pw:
+    browser=pw.chromium.launch(executable_path=os.getenv('CHROME'))
+    for width in (360,390,1280):
+        page=browser.new_page(viewport=dict(width=width,height=820),is_mobile=width<500,has_touch=width<500)
+        page.set_default_timeout(6000)
+        page.set_default_navigation_timeout(60000)
+        check(page)
+        print(width,'passed')
+        page.close()

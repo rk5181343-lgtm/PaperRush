@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>PaperRush • Sample library</title>
+  <link rel="stylesheet" href="style.css" />
+  <header>
+    <nav>
+      <strong
+        ><svg
+          width="36"
+          height="32"
+          viewBox="0 0 36 32"
+          fill="none"
+          stroke="#008b81"
+          stroke-width="2.6"
+        >
+          <path
+            d="M18 8Q10 2 2 5V26Q10 23 18 29Q26 23 34 26V5Q26 2 18 8V29"
+          /></svg
+        >Paper<span>Rush</span></strong
+      ><small>Sample only</small>
+    </nav>
+  </header>
+  <main>
+    <h1>Every paper. <span>One tap.</span></h1>
+    <p>Explore original CA and CMA samples. No official exam papers.</p>
+    <section>
+      <div id="courses"></div>
+      <div class="grid">
+        <label
+          >Level<select id="level">
+            <option>Foundation</option>
+            <option selected>Intermediate</option>
+            <option>Final</option>
+          </select></label
+        >
+        <label>Subject<select id="subject"></select></label>
+        <label>Attempt<select id="attempt"></select></label>
+      </div>
+    </section>
+    <p id="warning" role="status"></p>
+    <div class="split">
+      <div>
+        <h2>Attempt Shelf</h2>
+        <p id="summary"></p>
+        <div id="hint"></div>
+        <div id="list"></div>
+      </div>
+      <section id="reader" tabindex="-1" aria-label="PDF reader">
+        <div class="bar">
+          <b id="title"></b><a id="download">Download PDF ↓</a>
+        </div>
+        <div id="pair"></div>
+        <div class="tools">
+          <button id="prev" aria-label="Previous page">‹</button
+          ><output id="count"></output
+          ><button id="next" aria-label="Next page">›</button>
+          <button id="minus" aria-label="Zoom out">−</button
+          ><output id="scale"></output
+          ><button id="plus" aria-label="Zoom in">+</button>
+        </div>
+        <div id="paper"></div>
+        <button id="back">↑ Back to shelf</button>
+      </section>
+    </div>
+    <footer>
+      Schedule snapshot · 29 Dec 2026 · Preferences saved on this device
+      <button id="admin">Admin demo</button>
+    </footer>
+    <dialog>
+      <h2>Review a sample</h2>
+      <p>
+        Local simulation only. Authentication, official source checkers and
+        shared database are disconnected.
+      </p>
+      <b id="candidate"></b>
+      <p id="decision"></p>
+      <button id="yes">Approve</button> <button id="no">Reject</button>
+      <button id="reset">Reset review</button>
+      <button id="closeDialog">Close</button>
+    </dialog>
+  </main>
+  <script src="app.js"></script>
+</html>
