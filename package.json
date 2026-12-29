@@ -1,0 +1,1 @@
+{"name":"paperrush","private":true,"scripts":{"build":"node build.mjs"},"dependencies":{"pdfjs-dist":"6.5.438"}}

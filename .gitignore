@@ -1,3 +1,7 @@
 .qa/
 .vercel/
 .env*
+node_modules/
+dist/
+.review/
+__pycache__/

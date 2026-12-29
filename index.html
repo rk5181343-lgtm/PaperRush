@@ -26,6 +26,7 @@
   </header>
   <main>
     <h1>Every paper. <span>One tap.</span></h1>
+    <button id="openLocal">Open my PDF ↑</button>
     <p>Explore original CA and CMA samples. No official exam papers.</p>
     <section>
       <div id="courses"></div>
@@ -66,6 +67,31 @@
         <button id="back">↑ Back to shelf</button>
       </section>
     </div>
+    <dialog id="localReader" aria-label="Device PDF reader">
+      <div class="bar">
+        <b>On this device</b><button id="dismiss">Close</button>
+      </div>
+      <p>
+        Choose a PDF you have permission to read. Files stay on this device.
+        Limit 25 MB.
+      </p>
+      <input
+        aria-label="Select PDF"
+        id="device"
+        type="file"
+        accept="application/pdf,.pdf"
+      />
+      <p id="notice" role="status"></p>
+      <div class="tools" id="controls" hidden>
+        <button id="prior" aria-label="Previous PDF page">‹</button
+        ><output id="position"></output
+        ><button id="forward" aria-label="Next PDF page">›</button>
+        <button id="smaller" aria-label="Decrease PDF zoom">−</button
+        ><output id="percent"></output
+        ><button id="larger" aria-label="Increase PDF zoom">+</button>
+      </div>
+      <div id="surface"></div>
+    </dialog>
     <footer>
       Schedule snapshot · 29 Dec 2026 · Preferences saved on this device
       <button id="admin">Admin demo</button>
@@ -84,4 +110,5 @@
     </dialog>
   </main>
   <script src="app.js"></script>
+  <script src="local.js"></script>
 </html>

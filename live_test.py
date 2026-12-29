@@ -1,22 +1,39 @@
-"""Use system TLS trust for the three public assets in a proxied test environment."""
-import subprocess,sys,runpy
+"""Serve exact build bytes to Chromium, optionally checking public HTTPS assets."""
+from pathlib import Path
+import mimetypes
+import runpy
+import subprocess
+import sys
 from playwright.sync_api import Browser
-url='https://paperrush.vercel.app/'
-orig=Browser.new_page
-cache={}
-def create(self,**kwargs):
- page=orig(self,**kwargs)
- def fetch(route):
-  path=route.request.url[len(url):]
-  if path not in ('','style.css','app.js'):
-   return route.abort()
-  if path not in cache: cache[path]=subprocess.check_output(['curl','-fsS',url+path])
-  data=cache[path]
-  assert data==open(path or 'index.html','rb').read(),path
-  print('Verified',path or '/')
-  route.fulfill(body=data,content_type={'':'text/html; charset=utf-8','app.js':'application/javascript; charset=utf-8','style.css':'text/css'}[path])
- page.route(url+'**',fetch)
- return page
-Browser.new_page=create
-sys.argv=['test.py',url]
+
+live = '--live' in sys.argv
+url = 'https://paperrush.vercel.app/' if live else 'https://paperrush.test/'
+orig = Browser.new_page
+cache = {}
+root = Path('dist').resolve()
+
+def create(self, **kwargs):
+    page = orig(self, **kwargs)
+    def fetch(route):
+        request = route.request
+        assert request.method == 'GET' and request.url.startswith(url), 'Unexpected outbound request'
+        path = request.url[len(url):] or 'index.html'
+        file = (root / path).resolve()
+        assert file.is_relative_to(root) and file.is_file(), path
+        if path not in cache:
+            data = file.read_bytes()
+            if live:
+                response = subprocess.check_output(['curl','-fsS','--max-time','45',request.url])
+                assert response == data, path
+            cache[path] = data
+            print('Verified', path)
+        mime = mimetypes.guess_type(path)[0] or 'application/octet-stream'
+        if path.endswith(('.js','.mjs','.html','.css')):
+            mime += '; charset=utf-8'
+        route.fulfill(body=cache[path],content_type=mime)
+    page.context.route('**/*', fetch)
+    return page
+
+Browser.new_page = create
+sys.argv = ['test.py',url]
 runpy.run_path('test.py')

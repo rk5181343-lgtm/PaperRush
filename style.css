@@ -293,3 +293,28 @@ label {
     grid-area: auto;
   }
 }
+#openLocal {
+  color: #00776f;
+  padding-left: 0;
+  text-decoration: underline;
+}
+#localReader {
+  width: min(900px, 96%);
+  padding: 14px;
+}
+#localReader input {
+  width: 100%;
+  font-size: 14px;
+}
+#controls[hidden] {
+  display: none;
+}
+#surface {
+  max-height: 56dvh;
+  overflow: auto;
+  background: #e2eaf0;
+}
+#surface canvas {
+  display: block;
+  margin: auto;
+}

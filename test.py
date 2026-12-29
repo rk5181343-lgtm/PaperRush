@@ -64,7 +64,7 @@ dates = [
     ['May 2027','November 2026','May 2026','January 2026'],
     ['December 2026','June 2026','December 2025','June 2025'],
 ]
-url = sys.argv[1] if len(sys.argv)>1 else Path('index.html').resolve().as_uri()
+url = sys.argv[1] if len(sys.argv)>1 else 'http://localhost:8000/'
 
 def check_reader(p):
     assert 'ORIGINAL SAMPLE' in p.inner_text('#paper')
@@ -84,6 +84,28 @@ def check_reader(p):
     p.click('#minus')
     assert p.inner_text('#scale')=='100%' and p.is_disabled('#prev')
 
+def check_device(p):
+    with fitz.open() as pdf:
+        for label in ('First original exercise', 'Second original exercise'):
+            pdf.new_page().insert_text((40,70),label)
+        data = pdf.tobytes()
+    p.click('#openLocal')
+    def choose(data):
+        p.set_input_files('#device',dict(name='example.pdf',mimeType='application/pdf',buffer=data))
+    choose(b'not a PDF')
+    p.get_by_text('Could not open',exact=False).wait_for()
+    choose(data)
+    p.locator('#surface canvas').wait_for(timeout=90000)
+    assert p.inner_text('#position')=='1 / 2'
+    assert p.eval_on_selector('#surface canvas', 'c=>c.getContext("2d").getImageData(0,0,c.width,c.height).data.some(v=>v<100)')
+    p.click('#forward')
+    p.wait_for_function("document.querySelector('#position').textContent==='2 / 2'")
+    p.click('#larger')
+    p.wait_for_function("document.querySelector('#percent').textContent==='125%'")
+    p.click('#dismiss')
+    p.locator('#surface canvas').wait_for(state='detached')
+    assert p.inner_text('#scale')=='100%'
+
 def check_review(p):
     for action,state in [('yes','Approved'),('no','Rejected'),('reset','Pending review')]:
         p.click('#admin')
@@ -102,6 +124,7 @@ def check(p):
     assert 'No official exam papers' in p.inner_text('main')
     assert "Latest held" in p.inner_text("#attempt option:checked")
     check_reader(p)
+    check_device(p)
     for i,subjects in enumerate(expected):
         course='CA' if i<3 else 'CMA'
         p.get_by_role('button',name=course,exact=True).click()

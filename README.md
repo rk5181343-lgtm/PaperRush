@@ -3,7 +3,7 @@
 Every paper. One tap.
 
 
-Static sample prototype. Open index.html directly or serve the folder with python -m http.server 8000. Deploy index.html, style.css, app.js and vercel.json to Vercel with no build command. No keys, login or external runtime dependencies.
+Sample library with a private device reader. Build with Node 24 using `npm ci --omit=optional --ignore-scripts && npm run build`. Serve only the generated dist folder with `python -m http.server 8000 -d dist`. The deployment installs pinned Mozilla PDF.js from npm. Its worker, font, CMap and WASM assets are self-hosted.
 
 ## Catalogue snapshot · 29 December 2026
 
@@ -11,14 +11,22 @@ Static sample prototype. Open index.html directly or serve the folder with pytho
 
 Selected recent and announced terms use [ICAI announcements](https://www.icai.org/category/examination-students/1), [January 2027](https://www.icai.org/post/24478), [May 2027](https://resource.cdn.icai.org/95537exam-may27announ.pdf), [ICMAI December 2026](https://cdn.icmai.in/upload/about/JournalTopic/24_20261116084109.pdf) and [earlier CMA terms](https://www.icmai.in/ClntStudents/ClntQuestionPaperList?menuId=9). The labels are fixed as of this snapshot. Recheck dates and update the latest held index with each schedule update. Term selection is independent of document availability.
 
-Four original exercise templates demonstrate eight subject selections. PYQ is an example of the format only, including for upcoming terms. Other subjects have an empty shelf. Preferences and review decisions use localStorage. Approve, reject or reset the third answer for a selection in Admin demo. Authentication, shared data and official checks are disconnected. The viewer interprets text operators from its own two-page ASCII PDFs only.
+Four original exercise templates demonstrate eight subject selections. PYQ is an example of the format only, including for upcoming terms. Other subjects have an empty shelf. Preferences and review decisions use localStorage. Approve, reject or reset the third answer for a selection in Admin demo. Authentication, shared data and official checks are disconnected. The sample preview interprets a fixed set of text operators. Open my PDF renders a user-selected authorized file with PDF.js in the browser. Files are not uploaded or persisted. Use unlocked files up to 25 MB. The local canvas reader supports paging and zoom, without embedded links, interactive forms or a selectable text layer.
 
-## Checks
+## Verification
 
-Install Python playwright and pymupdf, then run playwright install chromium and python test.py. Set CHROME for another Chromium executable. Pass the deployment URL as an optional argument. live_test.py checks the published sample files against disk via curl using system TLS trust, then feeds those responses to Playwright. Run from the project directory.
+Install Python playwright and pymupdf. Run `playwright install chromium` or set CHROME to your local binary. Run `python live_test.py` after building for isolated tests, `python test.py` against the local HTTP server, or `python live_test.py --live` to compare public HTTPS bytes with dist and test those assets in Chromium. Run `python -m unittest -v test_checker` for offline discovery fixtures.
 
-## Permission and future pipeline
+## Discovery and private review
 
-No ICAI or ICMAI files are included. Obtain documented rights for discovery, display, reproduction and download separately before enabling any official materials. Use only authorized public feeds or permitted links. Respect access controls, rates and terms. Keep restricted files out of storage and disable downloads without explicit rights.
+Public HTML index routes are [ICAI examination announcements](https://www.icai.org/category/examination-students/1) and [ICMAI updates](https://www.icmai.in/ClntStudents/UpdateandAnnouncements). These indexes may omit papers or require a browser. An empty parse requires review. No link is followed, no PDF or authenticated route is requested and no result is automatically classified as a new paper.
 
-After permission, schedule a deterministic daily job with separate ICAI and ICMAI metadata adapters. Validate allowlisted source URLs, course, level, subject code, syllabus revision, attempt, type, role, pair ID, rights and timestamps. Deduplicate by canonical source ID and revision, plus content digest only when authorized. Stage changes as pending and quarantine conflicts. Require authenticated role-based server review for corrected tags and approval or rejection with audit history. Publish approved records only. Show recent verification from successful checks, distinguish missing answers and stale syllabus versions, preserve previous records on failed checks, and withdraw revoked material. Use a maintained PDF viewer for authorized general documents. No AI API is needed.
+Before any live scan, record the institute's permission and applicable terms for automated access, extraction and retention, the exact route, request frequency and expiry. Confirm any restrictions on derived metadata. Stop on any ambiguity or withdrawal. The script additionally checks robots.txt and rejects redirects, unexpected media, empty results and restricted access. Run at most once per day per host, including scheduled runs. Each invocation waits 15 seconds after robots before fetching a single approved index.
+
+After permission, the maintainer can run `python checker.py --authorized ICAI` or substitute ICMAI on a private machine. The ignored .review folder contains local pending metadata with owner-only permissions on POSIX. Keep it outside backups shared with others. Compare the last successful snapshot, check titles and URLs as untrusted text and verify course, syllabus, paper, attempt, answer pairing and licensing independently. Missing links need review. Failed checks preserve previous records as unverified. After 30 days without a sighting they become stale. A changed title on the same URL replaces the pending title. Keep a private decision log. No public artefacts, issues, automatic approval or student ingestion are implemented.
+
+The proposed daily Actions job runs fixture tests at 02:37 UTC. Live checks are disabled unless repository administrators set PAPERRUSH_ICAI_METADATA or PAPERRUSH_ICMAI_METADATA to permitted for the corresponding approved source. Remove the variable before expiry. Scheduled checks log only success or a generic review flag, discard candidates and have read-only permissions. To review privately, run the local mode instead of a scheduled scan that day. Do not put candidate reports, agreements or private keys in this public repo. The demo buttons are unrelated to approval. A real release requires authenticated maintainer review through GitHub, protected branches, independent code review and an explicit approved-only export separate from this checker.
+
+## Before official publication
+
+Obtain documented rights from each rights holder for each applicable paper, answer, revision and supplement. Record permitted copying, storage, hosting, in-app display, redistribution, downloads, attribution, territory, term and revocation requirements separately. Public availability alone is insufficient. For remote rendering require authorized direct access, browser CORS support and suitable integrity and type checks. Never bypass controls. Add a withdrawal process and verify expiry before deployment. Until these gates are met the public catalogue remains sample-only.

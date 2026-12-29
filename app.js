@@ -1,6 +1,6 @@
 "use strict";
 const $ = (id) => document.getElementById(id);
-const modal = document.querySelector("dialog");
+const modal = document.querySelector("dialog:not(#localReader)");
 const options = {
   CA: {
     subjects: [

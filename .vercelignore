@@ -2,3 +2,10 @@
 test.py
 live_test.py
 README.md
+node_modules/
+dist/
+.review/
+__pycache__/
+checker.py
+test_checker.py
+.github/
