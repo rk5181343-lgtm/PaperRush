@@ -18,13 +18,13 @@ The dashboard uses ca.json and cma.json. Each record has a source key for its pu
 | Level | Past questions | Suggested answers | Revision or practice | Mock or model |
 |---|---|---|---|---|
 | CA Foundation | 21 including three Hindi papers, Jun 2024–Sep 2026 | 8, May and Sep 2026 | 12 RTP, May and Sep 2026 and Jan 2027 | One course model collection |
-| CA Intermediate | 48, May 2024–Sep 2026 | 12, May and Sep 2026 | 18 RTP plus one correction, May and Sep 2026 and Jan 2027 | Two model groups and Paper 3-A from May 2026 |
+| CA Intermediate | 48, May 2024–Sep 2026 | 12, May and Sep 2026 | 18 RTP plus one correction, May and Sep 2026 and Jan 2027 | Three Advanced Accounting mock pairs plus two model groups and Paper 3-A from May 2026 |
 | CA Final | 42, May 2024–Nov 2026 | 6, May 2026 | 12 RTP plus one correction, May and Nov 2026 | Two model groups |
 | CMA Foundation | 8, Jun and Dec 2026 | None linked | 4 PTP pairs | 16 MQP pairs |
 | CMA Intermediate | 32, Jun 2025–Dec 2026 | None linked | 8 PTP pairs | 32 MQP pairs |
 | CMA Final | 40, Jun 2025–Dec 2026 | None linked | 10 PTP pairs | 30 MQP pairs |
 
-CA mock schedules and sign-in pages are excluded. ICAI model collections are separate from timed mock series. The Foundation English and Hindi links are distinct. A suggested answer may exist without a question. Missing links do not establish that no document exists. The [ICAI mock index](https://boslive.icai.org/education_content.php?p=Mock%20Test%20Papers) did not provide verified public subject-level mock originals for the selected terms.
+CA mock schedules and sign-in pages are excluded. ICAI model collections are separate from timed mock series. The Foundation English and Hindi links are distinct. A suggested answer may exist without a question. Missing links do not establish that no document exists. Advanced Accounting has three individually indexed BoS mock pairs. The [May schedule](https://resource.cdn.icai.org/84576bos210225b.pdf) confirms 8 March 2025 for Series I. The [September schedule](https://resource.cdn.icai.org/86421bos-aps1013-mtp-series-I-II-sep2025-exam.pdf) confirms 21 July and 4 August 2025 for Series I and II. The Series II answer heading says July, but the indexed paper date, series, subject and schedule agree on 4 August. Schedules are metadata sources only.
 
 CMA revision uses Practice Test Papers scoped to Syllabus 2022. Model Question Papers are term-specific, with sets 1 and 2 for June and December 2026 except June Final where only set 1 was verified. The model menu uses the normal public form choices Foundation, Intermediate and Final for each term. Some answer files also include the questions. For June 2026 Final Paper 20A, the link under the Final group is used. The duplicate listing before Paper 13 is omitted.
 

@@ -188,10 +188,7 @@ function card(type, selected, number) {
     (d) =>
       d.paper === number && d.type === type && (scoped || d.term === current),
   );
-  if (type === "MTP") {
-    box.append(
-      element("p", "No verified mock series for this attempt.", "empty"),
-    );
+  function appendModels() {
     box.append(element("b", "ICAI model papers · separate collection", "sub"));
     box.append(
       element("p", "Course or group material, independent of your attempt."),
@@ -200,10 +197,29 @@ function card(type, selected, number) {
     const bundles = selected.filter(
       (d) =>
         d.type === type &&
+        d.term === "Course" &&
         (d.paper === group ||
           (d.paper === number && terms[index()].indexOf(current) <= 2)),
     );
     for (const d of bundles) row(box, d);
+  }
+  if (type === "MTP" && !records.length) {
+    box.append(
+      element("p", "No verified mock series for this attempt.", "empty"),
+    );
+    const other = selected.find(
+      (d) =>
+        d.type === "MTP" && d.paper === number && d.term === "September 2025",
+    );
+    if (other) {
+      const jump = element("button", "View September 2025 mocks →", "jump");
+      jump.onclick = () => {
+        attempt.value = other.term;
+        attempt.onchange();
+      };
+      box.append(jump);
+    }
+    appendModels();
     return box;
   }
   box.append(
@@ -266,7 +282,18 @@ function card(type, selected, number) {
     box.append(menu);
     records = records.filter((d) => d.series === active);
   } else if (series[0]) box.append(element("b", series[0], "sub"));
+  if (type === "MTP") {
+    box.append(element("p", "Mock date · " + records[0].date));
+    if (records[0].series === "Series II")
+      box.append(
+        element(
+          "p",
+          "The answer heading says July. Both papers are dated 4 August 2025.",
+        ),
+      );
+  }
   for (const doc of records) row(box, doc);
+  if (type === "MTP") appendModels();
   if (records.every((d) => d.role === "Suggested answer"))
     box.append(element("p", "Question paper unavailable."));
   if (!records.some((d) => /answer/i.test(d.role)))

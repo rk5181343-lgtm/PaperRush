@@ -126,12 +126,12 @@ def check(p):
             for kind,href,series in links:
                 doc=next(d for d in documents if d['url']==href)
                 assert doc['level']==i and doc['type']==kind
-                if kind=='MTP':
+                if kind=='MTP' and doc['term']=='Course':
                     assert doc['paper'] in ('all',paper,'I' if int(paper)<=3 else 'II')
                 else:
                     assert doc['paper']==paper
                     assert doc['term']==('Syllabus 2022' if kind=='PTP' else term)
-                if series:
+                if series and doc['term']!='Course':
                     assert series==(doc['series'] or 'English')
                 seen.add(href)
         if i==1:
@@ -141,6 +141,14 @@ def check(p):
             assert p.input_value('#attempt')=='September 2026'
             p.select_option('#subject',index=0)
             assert p.locator('.card a').first.get_attribute('href')==destination('September 2026',1)
+            p.select_option('#attempt','September 2025')
+            p.get_by_role('button',name='Series II',exact=True).click()
+            p.reload()
+            card=p.locator('.card').last
+            assert '4 August 2025' in card.inner_text()
+            assert all('MTP_52_48_' in card.locator('a').nth(n).get_attribute('href') for n in [0,1])
+            p.select_option('#subject',index=1)
+            assert 'No verified mock series' in card.inner_text()
         if i==3:
             p.select_option('#attempt','December 2026')
             p.select_option('#subject',index=0)

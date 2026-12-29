@@ -106,7 +106,8 @@ class OfficialLinks(unittest.TestCase):
             for d in data['docs']:
                 self.assertIn(d['src'],data['sources'])
                 url=urlsplit(d['url'])
-                self.assertEqual((url.scheme,url.netloc),('https',host))
+                mock=d['type']=='MTP' and d['term']!='Course'
+                self.assertEqual((url.scheme,url.netloc),('https','boslive.icai.org' if mock else host))
                 self.assertTrue(url.path.lower().endswith('.pdf'))
                 self.assertNotIn(' ',d['url'])
                 self.assertNotIn(d['url'],seen)
@@ -114,14 +115,19 @@ class OfficialLinks(unittest.TestCase):
                 counts[d['level']]+=1
                 if d['type']=='PTP':
                     self.assertEqual(d['term'],'Syllabus 2022')
-                if d['type']=='MTP':
+                if mock:
+                    self.assertEqual((d['level'],d['paper']),(1,'1'))
+                    dates={('May 2025','Series I'):'8 March 2025',('September 2025','Series I'):'21 July 2025',('September 2025','Series II'):'4 August 2025'}
+                    self.assertEqual(d['date'],dates[(d['term'],d['series'])])
+                    self.assertIn('_'+d['role'].upper()+'S_',url.path)
+                elif d['type']=='MTP':
                     self.assertEqual(d['term'],'Course')
                     self.assertIn('Model Test Paper',d['role'])
-                if d['type'] in ('MQP','PTP'):
+                if mock or d['type'] in ('MQP','PTP'):
                     key=tuple(d[k] for k in ('level','term','paper','type','series'))
                     groups.setdefault(key,[]).append(d['role'])
-        self.assertEqual([counts[i] for i in range(6)],[42,82,63,48,112,120])
-        self.assertEqual(len(groups),100)
+        self.assertEqual([counts[i] for i in range(6)],[42,88,63,48,112,120])
+        self.assertEqual(len(groups),103)
         for pair in groups.values():
             self.assertIn(pair,[['Question','Answer'],['Question','Question & answer']])
 

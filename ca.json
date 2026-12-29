@@ -18,7 +18,9 @@
     "a3": "https://www.icai.org/post/sugg-ans-final-may2026",
     "m1": "https://boslive.icai.org/education_content_modelTestPapers.php?c=Foundation",
     "m2": "https://boslive.icai.org/education_content_modelTestPapers.php?c=Intermediate",
-    "m3": "https://boslive.icai.org/education_content_modelTestPapers.php?c=Final"
+    "m3": "https://boslive.icai.org/education_content_modelTestPapers.php?c=Final",
+    "mockMay": "https://resource.cdn.icai.org/84576bos210225b.pdf",
+    "mockSep": "https://resource.cdn.icai.org/86421bos-aps1013-mtp-series-I-II-sep2025-exam.pdf"
   },
   "docs": [
     {
@@ -1890,6 +1892,72 @@
       "series": "",
       "url": "https://resource.cdn.icai.org/84557bos68130-final-gp2.pdf",
       "src": "m3"
+    },
+    {
+      "level": 1,
+      "term": "May 2025",
+      "type": "MTP",
+      "paper": "1",
+      "role": "Question",
+      "series": "Series I",
+      "url": "https://boslive.icai.org/mock_test_paper/MTP_44_48_QUESTIONS_1741340774.pdf",
+      "src": "mockMay",
+      "date": "8 March 2025"
+    },
+    {
+      "level": 1,
+      "term": "May 2025",
+      "type": "MTP",
+      "paper": "1",
+      "role": "Answer",
+      "series": "Series I",
+      "url": "https://boslive.icai.org/mock_test_paper/MTP_44_48_ANSWERS_1741591757.pdf",
+      "src": "mockMay",
+      "date": "8 March 2025"
+    },
+    {
+      "level": 1,
+      "term": "September 2025",
+      "type": "MTP",
+      "paper": "1",
+      "role": "Question",
+      "series": "Series I",
+      "url": "https://boslive.icai.org/mock_test_paper/MTP_51_48_QUESTIONS_1752990730.pdf",
+      "src": "mockSep",
+      "date": "21 July 2025"
+    },
+    {
+      "level": 1,
+      "term": "September 2025",
+      "type": "MTP",
+      "paper": "1",
+      "role": "Answer",
+      "series": "Series I",
+      "url": "https://boslive.icai.org/mock_test_paper/MTP_51_48_ANSWERS_1753159591.pdf",
+      "src": "mockSep",
+      "date": "21 July 2025"
+    },
+    {
+      "level": 1,
+      "term": "September 2025",
+      "type": "MTP",
+      "paper": "1",
+      "role": "Question",
+      "series": "Series II",
+      "url": "https://boslive.icai.org/mock_test_paper/MTP_52_48_QUESTIONS_1754050421.pdf",
+      "src": "mockSep",
+      "date": "4 August 2025"
+    },
+    {
+      "level": 1,
+      "term": "September 2025",
+      "type": "MTP",
+      "paper": "1",
+      "role": "Answer",
+      "series": "Series II",
+      "url": "https://boslive.icai.org/mock_test_paper/MTP_52_48_ANSWERS_1754298414.pdf",
+      "src": "mockSep",
+      "date": "4 August 2025"
     }
   ]
 }
